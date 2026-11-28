@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T16:00:30Z",
+  "updated": "2026-11-28T22:32:37Z",
   "count": 39,
   "items": [
     {
@@ -17,7 +17,7 @@
     {
       "date": "2026-11-20",
       "type": "",
-      "player": "Fernando Cruz",
+      "player": "Luis Gil",
       "description": "Not Offered Contract and Became Free Agent (non-tendered)"
     },
     {
@@ -29,26 +29,8 @@
     {
       "date": "2026-11-20",
       "type": "",
-      "player": "Luis Gil",
+      "player": "Fernando Cruz",
       "description": "Not Offered Contract and Became Free Agent (non-tendered)"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "",
-      "player": "Chase Hampton",
-      "description": "Acquired Off Waivers From Baltimore"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "purchased",
-      "player": "Garrett Martin",
-      "description": "Purchased From Minors"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "purchased",
-      "player": "Kyle Carr",
-      "description": "Purchased From Minors"
     },
     {
       "date": "2026-11-17",
@@ -59,55 +41,37 @@
     {
       "date": "2026-11-17",
       "type": "",
+      "player": "Chase Hampton",
+      "description": "Acquired Off Waivers From Baltimore"
+    },
+    {
+      "date": "2026-11-17",
+      "type": "",
       "player": "David Bednar",
       "description": "Accepted Qualifying Offer - Added to Roster"
     },
     {
-      "date": "2026-11-02",
-      "type": "",
-      "player": "Fernando Cruz",
-      "description": "Removed From 60-Day IL (Right elbow discomfort)"
-    },
-    {
-      "date": "2026-11-02",
-      "type": "",
-      "player": "Jarred Kelenic",
-      "description": "Declared Free Agency"
-    },
-    {
-      "date": "2026-11-02",
-      "type": "",
-      "player": "Justin Topa",
-      "description": "Declared Free Agency"
-    },
-    {
-      "date": "2026-11-02",
+      "date": "2026-11-17",
       "type": "purchased",
-      "player": "Marco Luciano",
+      "player": "Kyle Carr",
+      "description": "Purchased From Minors"
+    },
+    {
+      "date": "2026-11-17",
+      "type": "purchased",
+      "player": "Garrett Martin",
       "description": "Purchased From Minors"
     },
     {
       "date": "2026-11-02",
       "type": "",
+      "player": "David Bednar",
+      "description": "Tendered Qualifying Offer (accepted)"
+    },
+    {
+      "date": "2026-11-02",
+      "type": "",
       "player": "Elijah Morgan",
-      "description": "Declared Free Agency"
-    },
-    {
-      "date": "2026-11-02",
-      "type": "",
-      "player": "Alexander Cornielle",
-      "description": "Declared Free Agency"
-    },
-    {
-      "date": "2026-11-02",
-      "type": "",
-      "player": "Kervin Castro",
-      "description": "Removed From 60-Day IL (Right elbow neuritis)"
-    },
-    {
-      "date": "2026-11-02",
-      "type": "",
-      "player": "Kenedy Corona",
       "description": "Declared Free Agency"
     },
     {
@@ -119,19 +83,49 @@
     {
       "date": "2026-11-02",
       "type": "",
-      "player": "David Bednar",
-      "description": "Tendered Qualifying Offer (accepted)"
-    },
-    {
-      "date": "2026-11-02",
-      "type": "",
       "player": "Duke Ellis",
       "description": "Declared Free Agency"
     },
     {
-      "date": "2026-10-29",
+      "date": "2026-11-02",
       "type": "",
-      "player": "Jazz Chisholm Jr.",
+      "player": "Kenedy Corona",
+      "description": "Declared Free Agency"
+    },
+    {
+      "date": "2026-11-02",
+      "type": "",
+      "player": "Justin Topa",
+      "description": "Declared Free Agency"
+    },
+    {
+      "date": "2026-11-02",
+      "type": "",
+      "player": "Fernando Cruz",
+      "description": "Removed From 60-Day IL (Right elbow discomfort)"
+    },
+    {
+      "date": "2026-11-02",
+      "type": "purchased",
+      "player": "Marco Luciano",
+      "description": "Purchased From Minors"
+    },
+    {
+      "date": "2026-11-02",
+      "type": "",
+      "player": "Kervin Castro",
+      "description": "Removed From 60-Day IL (Right elbow neuritis)"
+    },
+    {
+      "date": "2026-11-02",
+      "type": "",
+      "player": "Jarred Kelenic",
+      "description": "Declared Free Agency"
+    },
+    {
+      "date": "2026-11-02",
+      "type": "",
+      "player": "Alexander Cornielle",
       "description": "Declared Free Agency"
     },
     {
@@ -143,7 +137,7 @@
     {
       "date": "2026-10-29",
       "type": "",
-      "player": "Paul Blackburn",
+      "player": "Tim Hill",
       "description": "Declared Free Agency"
     },
     {
@@ -161,6 +155,24 @@
     {
       "date": "2026-10-29",
       "type": "",
+      "player": "Paul Blackburn",
+      "description": "Declared Free Agency"
+    },
+    {
+      "date": "2026-10-29",
+      "type": "",
+      "player": "Trent Grisham",
+      "description": "Declared Free Agency"
+    },
+    {
+      "date": "2026-10-29",
+      "type": "",
+      "player": "Jazz Chisholm Jr.",
+      "description": "Declared Free Agency"
+    },
+    {
+      "date": "2026-10-29",
+      "type": "",
       "player": "John Schreiber",
       "description": "Declared Free Agency"
     },
@@ -173,13 +185,7 @@
     {
       "date": "2026-10-29",
       "type": "",
-      "player": "Trent Grisham",
-      "description": "Declared Free Agency"
-    },
-    {
-      "date": "2026-10-29",
-      "type": "",
-      "player": "Tim Hill",
+      "player": "Amed Rosario",
       "description": "Declared Free Agency"
     },
     {
@@ -189,22 +195,16 @@
       "description": "Declared Free Agency"
     },
     {
-      "date": "2026-10-29",
+      "date": "2026-10-08",
       "type": "",
-      "player": "Amed Rosario",
-      "description": "Declared Free Agency"
+      "player": "Clarke Schmidt",
+      "description": "Removed From 15-Day IL (Right biceps neuritis)"
     },
     {
       "date": "2026-10-08",
       "type": "",
       "player": "Aaron Judge",
       "description": "Removed From 10-Day IL (Strained right calf)"
-    },
-    {
-      "date": "2026-10-08",
-      "type": "",
-      "player": "Clarke Schmidt",
-      "description": "Removed From 15-Day IL (Right biceps neuritis)"
     },
     {
       "date": "2026-10-03",
@@ -226,15 +226,15 @@
     },
     {
       "date": "2026-09-29",
-      "type": "",
-      "player": "Giancarlo Stanton",
-      "description": "Removed From 60-Day IL (Strained right calf)"
-    },
-    {
-      "date": "2026-09-29",
       "type": "designated",
       "player": "Alexander Cornielle",
       "description": "Designated for Assignment"
+    },
+    {
+      "date": "2026-09-29",
+      "type": "",
+      "player": "Giancarlo Stanton",
+      "description": "Removed From 60-Day IL (Strained right calf)"
     }
   ]
 }
