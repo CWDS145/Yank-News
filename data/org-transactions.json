@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T20:59:12Z",
+  "updated": "2026-11-29T02:07:37Z",
   "items": [
     {
       "id": 951125,
@@ -15,19 +15,6 @@
       "description": "New York Yankees signed free agent RHP Jonathan Loáisiga."
     },
     {
-      "id": 950958,
-      "date": "2026-11-24",
-      "type_code": "SFA",
-      "type_desc": "Signed as Free Agent",
-      "player_id": 608718,
-      "player": "Brent Suter",
-      "from_team_id": null,
-      "to_team_id": 147,
-      "from": null,
-      "to": "New York Yankees",
-      "description": "New York Yankees signed free agent LHP Brent Suter."
-    },
-    {
       "id": 950957,
       "date": "2026-11-24",
       "type_code": "SFA",
@@ -41,17 +28,17 @@
       "description": "New York Yankees signed free agent LHP Tim Hill."
     },
     {
-      "id": 951114,
-      "date": "2026-11-23",
+      "id": 950958,
+      "date": "2026-11-24",
       "type_code": "SFA",
       "type_desc": "Signed as Free Agent",
-      "player_id": 845257,
-      "player": "Yonerson Garcia",
+      "player_id": 608718,
+      "player": "Brent Suter",
       "from_team_id": null,
       "to_team_id": 147,
       "from": null,
       "to": "New York Yankees",
-      "description": "New York Yankees signed free agent LHP Yonerson Garcia to a minor league contract."
+      "description": "New York Yankees signed free agent LHP Brent Suter."
     },
     {
       "id": 951120,
@@ -65,6 +52,19 @@
       "from": null,
       "to": "New York Yankees",
       "description": "New York Yankees signed free agent LHP Diego Rincones to a minor league contract."
+    },
+    {
+      "id": 951114,
+      "date": "2026-11-23",
+      "type_code": "SFA",
+      "type_desc": "Signed as Free Agent",
+      "player_id": 845257,
+      "player": "Yonerson Garcia",
+      "from_team_id": null,
+      "to_team_id": 147,
+      "from": null,
+      "to": "New York Yankees",
+      "description": "New York Yankees signed free agent LHP Yonerson Garcia to a minor league contract."
     },
     {
       "id": 950777,
@@ -93,19 +93,6 @@
       "description": "RHP Luis Gil elected free agency."
     },
     {
-      "id": 950408,
-      "date": "2026-11-17",
-      "type_code": "SFA",
-      "type_desc": "Signed as Free Agent",
-      "player_id": 670280,
-      "player": "David Bednar",
-      "from_team_id": null,
-      "to_team_id": 147,
-      "from": null,
-      "to": "New York Yankees",
-      "description": "New York Yankees signed free agent RHP David Bednar."
-    },
-    {
       "id": 950366,
       "date": "2026-11-17",
       "type_code": "CLW",
@@ -119,17 +106,17 @@
       "description": "New York Yankees claimed RHP Chase Hampton off waivers from Baltimore Orioles."
     },
     {
-      "id": 950409,
+      "id": 950408,
       "date": "2026-11-17",
-      "type_code": "SE",
-      "type_desc": "Selected",
-      "player_id": 694805,
-      "player": "Kyle Carr",
-      "from_team_id": 531,
+      "type_code": "SFA",
+      "type_desc": "Signed as Free Agent",
+      "player_id": 670280,
+      "player": "David Bednar",
+      "from_team_id": null,
       "to_team_id": 147,
-      "from": "AAA Scranton/Wilkes-Barre Highlanders",
+      "from": null,
       "to": "New York Yankees",
-      "description": "New York Yankees selected the contract of LHP Kyle Carr from Scranton/Wilkes-Barre Highlanders."
+      "description": "New York Yankees signed free agent RHP David Bednar."
     },
     {
       "id": 950410,
@@ -158,6 +145,19 @@
       "description": "New York Yankees selected the contract of RF Garrett Martin from Scranton/Wilkes-Barre Highlanders."
     },
     {
+      "id": 950409,
+      "date": "2026-11-17",
+      "type_code": "SE",
+      "type_desc": "Selected",
+      "player_id": 694805,
+      "player": "Kyle Carr",
+      "from_team_id": 531,
+      "to_team_id": 147,
+      "from": "AAA Scranton/Wilkes-Barre Highlanders",
+      "to": "New York Yankees",
+      "description": "New York Yankees selected the contract of LHP Kyle Carr from Scranton/Wilkes-Barre Highlanders."
+    },
+    {
       "id": 950660,
       "date": "2026-11-13",
       "type_code": "SFA",
@@ -184,19 +184,6 @@
       "description": "OF Allan Castro assigned to Scranton/Wilkes-Barre Highlanders."
     },
     {
-      "id": 947779,
-      "date": "2026-11-02",
-      "type_code": "SC",
-      "type_desc": "Status Change",
-      "player_id": 665645,
-      "player": "Kervin Castro",
-      "from_team_id": null,
-      "to_team_id": 147,
-      "from": null,
-      "to": "New York Yankees",
-      "description": "New York Yankees activated RHP Kervin Castro from the 60-day injured list."
-    },
-    {
       "id": 947780,
       "date": "2026-11-02",
       "type_code": "SC",
@@ -208,6 +195,19 @@
       "from": null,
       "to": "New York Yankees",
       "description": "New York Yankees activated RHP Fernando Cruz from the 60-day injured list."
+    },
+    {
+      "id": 947779,
+      "date": "2026-11-02",
+      "type_code": "SC",
+      "type_desc": "Status Change",
+      "player_id": 665645,
+      "player": "Kervin Castro",
+      "from_team_id": null,
+      "to_team_id": 147,
+      "from": null,
+      "to": "New York Yankees",
+      "description": "New York Yankees activated RHP Kervin Castro from the 60-day injured list."
     },
     {
       "id": 947705,
@@ -637,136 +637,6 @@
       "from": null,
       "to": "Low-A Tampa Tarpons",
       "description": "Tampa Tarpons activated 1B Austin Green from the full-season injured list."
-    },
-    {
-      "id": 947317,
-      "date": "2026-10-29",
-      "type_code": "DFA",
-      "type_desc": "Declared Free Agency",
-      "player_id": 642232,
-      "player": "Ryan Yarbrough",
-      "from_team_id": null,
-      "to_team_id": 147,
-      "from": null,
-      "to": "New York Yankees",
-      "description": "LHP Ryan Yarbrough elected free agency."
-    },
-    {
-      "id": 947337,
-      "date": "2026-10-29",
-      "type_code": "DFA",
-      "type_desc": "Declared Free Agency",
-      "player_id": 670167,
-      "player": "John Schreiber",
-      "from_team_id": null,
-      "to_team_id": 147,
-      "from": null,
-      "to": "New York Yankees",
-      "description": "RHP John Schreiber elected free agency."
-    },
-    {
-      "id": 947421,
-      "date": "2026-10-29",
-      "type_code": "DFA",
-      "type_desc": "Declared Free Agency",
-      "player_id": 665862,
-      "player": "Jazz Chisholm Jr.",
-      "from_team_id": null,
-      "to_team_id": 147,
-      "from": null,
-      "to": "New York Yankees",
-      "description": "2B Jazz Chisholm Jr. elected free agency."
-    },
-    {
-      "id": 947401,
-      "date": "2026-10-29",
-      "type_code": "DFA",
-      "type_desc": "Declared Free Agency",
-      "player_id": 663757,
-      "player": "Trent Grisham",
-      "from_team_id": null,
-      "to_team_id": 147,
-      "from": null,
-      "to": "New York Yankees",
-      "description": "CF Trent Grisham elected free agency."
-    },
-    {
-      "id": 947395,
-      "date": "2026-10-29",
-      "type_code": "DFA",
-      "type_desc": "Declared Free Agency",
-      "player_id": 605242,
-      "player": "Michael Fulmer",
-      "from_team_id": null,
-      "to_team_id": 147,
-      "from": null,
-      "to": "New York Yankees",
-      "description": "RHP Michael Fulmer elected free agency."
-    },
-    {
-      "id": 947393,
-      "date": "2026-10-29",
-      "type_code": "DFA",
-      "type_desc": "Declared Free Agency",
-      "player_id": 502671,
-      "player": "Paul Goldschmidt",
-      "from_team_id": null,
-      "to_team_id": 147,
-      "from": null,
-      "to": "New York Yankees",
-      "description": "1B Paul Goldschmidt elected free agency."
-    },
-    {
-      "id": 947390,
-      "date": "2026-10-29",
-      "type_code": "DFA",
-      "type_desc": "Declared Free Agency",
-      "player_id": 657612,
-      "player": "Tim Hill",
-      "from_team_id": null,
-      "to_team_id": 147,
-      "from": null,
-      "to": "New York Yankees",
-      "description": "LHP Tim Hill elected free agency."
-    },
-    {
-      "id": 947348,
-      "date": "2026-10-29",
-      "type_code": "DFA",
-      "type_desc": "Declared Free Agency",
-      "player_id": 642708,
-      "player": "Amed Rosario",
-      "from_team_id": null,
-      "to_team_id": 147,
-      "from": null,
-      "to": "New York Yankees",
-      "description": "SS Amed Rosario elected free agency."
-    },
-    {
-      "id": 947417,
-      "date": "2026-10-29",
-      "type_code": "DFA",
-      "type_desc": "Declared Free Agency",
-      "player_id": 621112,
-      "player": "Paul Blackburn",
-      "from_team_id": null,
-      "to_team_id": 147,
-      "from": null,
-      "to": "New York Yankees",
-      "description": "RHP Paul Blackburn elected free agency."
-    },
-    {
-      "id": 947424,
-      "date": "2026-10-29",
-      "type_code": "DFA",
-      "type_desc": "Declared Free Agency",
-      "player_id": 670280,
-      "player": "David Bednar",
-      "from_team_id": null,
-      "to_team_id": 147,
-      "from": null,
-      "to": "New York Yankees",
-      "description": "RHP David Bednar elected free agency."
     }
   ]
 }
