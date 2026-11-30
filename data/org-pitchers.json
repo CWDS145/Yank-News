@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T10:46:46Z",
+  "updated": "2026-11-30T23:52:40Z",
   "season": 2026,
   "pitchers": [
     {
@@ -195,7 +195,7 @@
       "name": "Ben Hess",
       "position": "P",
       "level": "AA",
-      "level_since": "2026-11-02",
+      "level_since": "2026-04-18",
       "prior_level": null,
       "prior_level_since": null,
       "season": {
@@ -494,7 +494,7 @@
       "name": "Brian Hendry",
       "position": "P",
       "level": "AAA",
-      "level_since": "2026-11-02",
+      "level_since": "2026-07-21",
       "prior_level": "Low-A",
       "prior_level_since": "2026-06-27",
       "season": {
@@ -532,7 +532,7 @@
       "name": "Brock Selvidge",
       "position": "P",
       "level": "AA",
-      "level_since": "2026-11-02",
+      "level_since": "2026-03-17",
       "prior_level": null,
       "prior_level_since": null,
       "season": null,
@@ -806,7 +806,7 @@
       "id": 694633,
       "name": "Chase Hampton",
       "position": "P",
-      "level": "MLB",
+      "level": "AAA",
       "level_since": "2026-11-17",
       "prior_level": "AA",
       "prior_level_since": "2026-06-12",
@@ -2012,7 +2012,7 @@
       "name": "Luis Garcia",
       "position": "P",
       "level": "AAA",
-      "level_since": "2026-11-02",
+      "level_since": "2026-03-27",
       "prior_level": "MLB",
       "prior_level_since": "2026-03-22",
       "season": null,
@@ -2110,7 +2110,7 @@
       "name": "Mac Heuer",
       "position": "P",
       "level": "Low-A",
-      "level_since": "2026-11-02",
+      "level_since": "2026-04-28",
       "prior_level": null,
       "prior_level_since": null,
       "season": {
@@ -2248,6 +2248,44 @@
         "whip_num": 1.0115273775216138,
         "avg": ".206",
         "avg_num": 0.20588235294117646
+      },
+      "season_levels": [
+        "MLB",
+        "AAA"
+      ]
+    },
+    {
+      "id": 691769,
+      "name": "Philip Abner",
+      "position": "P",
+      "level": "MLB",
+      "level_since": "2026-11-30",
+      "prior_level": null,
+      "prior_level_since": null,
+      "season": {
+        "w": 2,
+        "l": 1,
+        "g": 49,
+        "gs": 0,
+        "cg": 0,
+        "sho": 0,
+        "sv": 1,
+        "svo": 4,
+        "ip": "56.2",
+        "ip_outs": 170,
+        "h": 57,
+        "r": 39,
+        "er": 34,
+        "hr": 7,
+        "hb": 1,
+        "bb": 25,
+        "so": 53,
+        "era": "5.40",
+        "era_num": 5.4,
+        "whip": "1.45",
+        "whip_num": 1.4470588235294117,
+        "avg": ".263",
+        "avg_num": 0.2626728110599078
       },
       "season_levels": [
         "MLB",
@@ -2483,7 +2521,7 @@
       "name": "Thatcher Hurd",
       "position": "P",
       "level": "Low-A",
-      "level_since": "2026-11-02",
+      "level_since": "2026-05-26",
       "prior_level": null,
       "prior_level_since": null,
       "season": {
@@ -2709,7 +2747,7 @@
       "name": "Will Brian",
       "position": "P",
       "level": "AAA",
-      "level_since": "2026-11-02",
+      "level_since": "2026-06-20",
       "prior_level": "AA",
       "prior_level_since": "2026-06-14",
       "season": {
