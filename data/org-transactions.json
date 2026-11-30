@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T01:23:49Z",
+  "updated": "2026-11-30T10:41:13Z",
   "items": [
     {
       "id": 951125,
@@ -496,6 +496,45 @@
       "description": "Somerset Patriots activated RHP Ben Hess from the 60-day injured list."
     },
     {
+      "id": 948244,
+      "date": "2026-11-02",
+      "type_code": "SC",
+      "type_desc": "Status Change",
+      "player_id": 694834,
+      "player": "Tyler Wilson",
+      "from_team_id": null,
+      "to_team_id": 537,
+      "from": null,
+      "to": "High-A Hudson Valley Renegades",
+      "description": "Hudson Valley Renegades activated OF Tyler Wilson from the 60-day injured list."
+    },
+    {
+      "id": 948177,
+      "date": "2026-11-02",
+      "type_code": "SC",
+      "type_desc": "Status Change",
+      "player_id": 695589,
+      "player": "Ocean Gabonia",
+      "from_team_id": null,
+      "to_team_id": 537,
+      "from": null,
+      "to": "High-A Hudson Valley Renegades",
+      "description": "Hudson Valley Renegades activated RHP Ocean Gabonia from the full-season injured list."
+    },
+    {
+      "id": 948243,
+      "date": "2026-11-02",
+      "type_code": "SC",
+      "type_desc": "Status Change",
+      "player_id": 815147,
+      "player": "Wilson Rodriguez",
+      "from_team_id": null,
+      "to_team_id": 537,
+      "from": null,
+      "to": "High-A Hudson Valley Renegades",
+      "description": "Hudson Valley Renegades activated OF Wilson Rodriguez from the 60-day injured list."
+    },
+    {
       "id": 948178,
       "date": "2026-11-02",
       "type_code": "DFA",
@@ -522,71 +561,6 @@
       "description": "Hudson Valley Renegades activated C Josue Gonzalez from the 60-day injured list."
     },
     {
-      "id": 948244,
-      "date": "2026-11-02",
-      "type_code": "SC",
-      "type_desc": "Status Change",
-      "player_id": 694834,
-      "player": "Tyler Wilson",
-      "from_team_id": null,
-      "to_team_id": 537,
-      "from": null,
-      "to": "High-A Hudson Valley Renegades",
-      "description": "Hudson Valley Renegades activated OF Tyler Wilson from the 60-day injured list."
-    },
-    {
-      "id": 948243,
-      "date": "2026-11-02",
-      "type_code": "SC",
-      "type_desc": "Status Change",
-      "player_id": 815147,
-      "player": "Wilson Rodriguez",
-      "from_team_id": null,
-      "to_team_id": 537,
-      "from": null,
-      "to": "High-A Hudson Valley Renegades",
-      "description": "Hudson Valley Renegades activated OF Wilson Rodriguez from the 60-day injured list."
-    },
-    {
-      "id": 948177,
-      "date": "2026-11-02",
-      "type_code": "SC",
-      "type_desc": "Status Change",
-      "player_id": 695589,
-      "player": "Ocean Gabonia",
-      "from_team_id": null,
-      "to_team_id": 537,
-      "from": null,
-      "to": "High-A Hudson Valley Renegades",
-      "description": "Hudson Valley Renegades activated RHP Ocean Gabonia from the full-season injured list."
-    },
-    {
-      "id": 948470,
-      "date": "2026-11-02",
-      "type_code": "SC",
-      "type_desc": "Status Change",
-      "player_id": 806121,
-      "player": "Mac Heuer",
-      "from_team_id": null,
-      "to_team_id": 587,
-      "from": null,
-      "to": "Low-A Tampa Tarpons",
-      "description": "Tampa Tarpons activated RHP Mac Heuer from the full-season injured list."
-    },
-    {
-      "id": 948467,
-      "date": "2026-11-02",
-      "type_code": "SC",
-      "type_desc": "Status Change",
-      "player_id": 826142,
-      "player": "JoJo Jackson",
-      "from_team_id": null,
-      "to_team_id": 587,
-      "from": null,
-      "to": "Low-A Tampa Tarpons",
-      "description": "Tampa Tarpons activated OF JoJo Jackson from the 60-day injured list."
-    },
-    {
       "id": 948466,
       "date": "2026-11-02",
       "type_code": "SC",
@@ -598,19 +572,6 @@
       "from": null,
       "to": "Low-A Tampa Tarpons",
       "description": "Tampa Tarpons activated RHP Thatcher Hurd from the 60-day injured list."
-    },
-    {
-      "id": 948447,
-      "date": "2026-11-02",
-      "type_code": "DFA",
-      "type_desc": "Declared Free Agency",
-      "player_id": 692646,
-      "player": "Pedro Rodriguez",
-      "from_team_id": null,
-      "to_team_id": 587,
-      "from": null,
-      "to": "Low-A Tampa Tarpons",
-      "description": "LHP Pedro Rodriguez elected free agency."
     },
     {
       "id": 948468,
@@ -626,6 +587,19 @@
       "description": "Tampa Tarpons activated OF Richie Bonomolo Jr. from the 60-day injured list."
     },
     {
+      "id": 948447,
+      "date": "2026-11-02",
+      "type_code": "DFA",
+      "type_desc": "Declared Free Agency",
+      "player_id": 692646,
+      "player": "Pedro Rodriguez",
+      "from_team_id": null,
+      "to_team_id": 587,
+      "from": null,
+      "to": "Low-A Tampa Tarpons",
+      "description": "LHP Pedro Rodriguez elected free agency."
+    },
+    {
       "id": 948469,
       "date": "2026-11-02",
       "type_code": "SC",
@@ -637,6 +611,32 @@
       "from": null,
       "to": "Low-A Tampa Tarpons",
       "description": "Tampa Tarpons activated 1B Austin Green from the full-season injured list."
+    },
+    {
+      "id": 948467,
+      "date": "2026-11-02",
+      "type_code": "SC",
+      "type_desc": "Status Change",
+      "player_id": 826142,
+      "player": "JoJo Jackson",
+      "from_team_id": null,
+      "to_team_id": 587,
+      "from": null,
+      "to": "Low-A Tampa Tarpons",
+      "description": "Tampa Tarpons activated OF JoJo Jackson from the 60-day injured list."
+    },
+    {
+      "id": 948470,
+      "date": "2026-11-02",
+      "type_code": "SC",
+      "type_desc": "Status Change",
+      "player_id": 806121,
+      "player": "Mac Heuer",
+      "from_team_id": null,
+      "to_team_id": 587,
+      "from": null,
+      "to": "Low-A Tampa Tarpons",
+      "description": "Tampa Tarpons activated RHP Mac Heuer from the full-season injured list."
     }
   ]
 }
