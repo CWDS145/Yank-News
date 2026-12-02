@@ -1,6 +1,45 @@
 {
-  "updated": "2026-12-01T12:19:00Z",
+  "updated": "2026-12-02T11:01:07Z",
   "items": [
+    {
+      "id": 951638,
+      "date": "2026-12-01",
+      "type_code": "DES",
+      "type_desc": "Designated for Assignment",
+      "player_id": 690440,
+      "player": "Bradley Hanner",
+      "from_team_id": null,
+      "to_team_id": 147,
+      "from": null,
+      "to": "New York Yankees",
+      "description": "New York Yankees designated RHP Bradley Hanner for assignment."
+    },
+    {
+      "id": 951563,
+      "date": "2026-12-01",
+      "type_code": "SFA",
+      "type_desc": "Signed as Free Agent",
+      "player_id": 650333,
+      "player": "Luis Arraez",
+      "from_team_id": null,
+      "to_team_id": 147,
+      "from": null,
+      "to": "New York Yankees",
+      "description": "New York Yankees signed free agent 1B Luis Arraez."
+    },
+    {
+      "id": 951612,
+      "date": "2026-12-01",
+      "type_code": "SFA",
+      "type_desc": "Signed as Free Agent",
+      "player_id": 621112,
+      "player": "Paul Blackburn",
+      "from_team_id": null,
+      "to_team_id": 147,
+      "from": null,
+      "to": "New York Yankees",
+      "description": "New York Yankees signed free agent RHP Paul Blackburn."
+    },
     {
       "id": 951438,
       "date": "2026-11-30",
@@ -15,19 +54,6 @@
       "description": "New York Yankees signed free agent RHP Kosei Hiroike to a minor league contract."
     },
     {
-      "id": 951437,
-      "date": "2026-11-30",
-      "type_code": "CLW",
-      "type_desc": "Claimed Off Waivers",
-      "player_id": 691769,
-      "player": "Philip Abner",
-      "from_team_id": 120,
-      "to_team_id": 147,
-      "from": "Washington Nationals",
-      "to": "New York Yankees",
-      "description": "New York Yankees claimed LHP Philip Abner off waivers from Washington Nationals."
-    },
-    {
       "id": 951436,
       "date": "2026-11-30",
       "type_code": "OUT",
@@ -39,6 +65,32 @@
       "from": "New York Yankees",
       "to": "AAA Scranton/Wilkes-Barre Highlanders",
       "description": "New York Yankees sent RHP Chase Hampton outright to Scranton/Wilkes-Barre Highlanders."
+    },
+    {
+      "id": 951468,
+      "date": "2026-11-30",
+      "type_code": "TR",
+      "type_desc": "Trade",
+      "player_id": 621074,
+      "player": "Michael Rucker",
+      "from_team_id": 136,
+      "to_team_id": 147,
+      "from": "Seattle Mariners",
+      "to": "New York Yankees",
+      "description": "New York Yankees traded SS José Caballero to Seattle Mariners for RHP Michael Rucker and RHP Nathan Taylor."
+    },
+    {
+      "id": 951437,
+      "date": "2026-11-30",
+      "type_code": "CLW",
+      "type_desc": "Claimed Off Waivers",
+      "player_id": 691769,
+      "player": "Philip Abner",
+      "from_team_id": 120,
+      "to_team_id": 147,
+      "from": "Washington Nationals",
+      "to": "New York Yankees",
+      "description": "New York Yankees claimed LHP Philip Abner off waivers from Washington Nationals."
     },
     {
       "id": 951125,
@@ -80,19 +132,6 @@
       "description": "New York Yankees signed free agent LHP Tim Hill."
     },
     {
-      "id": 951114,
-      "date": "2026-11-23",
-      "type_code": "SFA",
-      "type_desc": "Signed as Free Agent",
-      "player_id": 845257,
-      "player": "Yonerson Garcia",
-      "from_team_id": null,
-      "to_team_id": 147,
-      "from": null,
-      "to": "New York Yankees",
-      "description": "New York Yankees signed free agent LHP Yonerson Garcia to a minor league contract."
-    },
-    {
       "id": 951120,
       "date": "2026-11-23",
       "type_code": "SFA",
@@ -106,17 +145,17 @@
       "description": "New York Yankees signed free agent LHP Diego Rincones to a minor league contract."
     },
     {
-      "id": 950777,
-      "date": "2026-11-20",
-      "type_code": "DFA",
-      "type_desc": "Declared Free Agency",
-      "player_id": 518585,
-      "player": "Fernando Cruz",
+      "id": 951114,
+      "date": "2026-11-23",
+      "type_code": "SFA",
+      "type_desc": "Signed as Free Agent",
+      "player_id": 845257,
+      "player": "Yonerson Garcia",
       "from_team_id": null,
       "to_team_id": 147,
       "from": null,
       "to": "New York Yankees",
-      "description": "RHP Fernando Cruz elected free agency."
+      "description": "New York Yankees signed free agent LHP Yonerson Garcia to a minor league contract."
     },
     {
       "id": 950778,
@@ -132,6 +171,19 @@
       "description": "RHP Luis Gil elected free agency."
     },
     {
+      "id": 950777,
+      "date": "2026-11-20",
+      "type_code": "DFA",
+      "type_desc": "Declared Free Agency",
+      "player_id": 518585,
+      "player": "Fernando Cruz",
+      "from_team_id": null,
+      "to_team_id": 147,
+      "from": null,
+      "to": "New York Yankees",
+      "description": "RHP Fernando Cruz elected free agency."
+    },
+    {
       "id": 950408,
       "date": "2026-11-17",
       "type_code": "SFA",
@@ -145,19 +197,6 @@
       "description": "New York Yankees signed free agent RHP David Bednar."
     },
     {
-      "id": 950409,
-      "date": "2026-11-17",
-      "type_code": "SE",
-      "type_desc": "Selected",
-      "player_id": 694805,
-      "player": "Kyle Carr",
-      "from_team_id": 531,
-      "to_team_id": 147,
-      "from": "AAA Scranton/Wilkes-Barre Highlanders",
-      "to": "New York Yankees",
-      "description": "New York Yankees selected the contract of LHP Kyle Carr from Scranton/Wilkes-Barre Highlanders."
-    },
-    {
       "id": 950410,
       "date": "2026-11-17",
       "type_code": "SE",
@@ -169,6 +208,19 @@
       "from": "AAA Scranton/Wilkes-Barre Highlanders",
       "to": "New York Yankees",
       "description": "New York Yankees selected the contract of RHP Carlos Lagrange from Scranton/Wilkes-Barre Highlanders."
+    },
+    {
+      "id": 950409,
+      "date": "2026-11-17",
+      "type_code": "SE",
+      "type_desc": "Selected",
+      "player_id": 694805,
+      "player": "Kyle Carr",
+      "from_team_id": 531,
+      "to_team_id": 147,
+      "from": "AAA Scranton/Wilkes-Barre Highlanders",
+      "to": "New York Yankees",
+      "description": "New York Yankees selected the contract of LHP Kyle Carr from Scranton/Wilkes-Barre Highlanders."
     },
     {
       "id": 950411,

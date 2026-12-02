@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T12:25:35Z",
+  "updated": "2026-12-02T11:07:11Z",
   "season": 2026,
   "pitchers": [
     {
@@ -225,44 +225,6 @@
       },
       "season_levels": [
         "AA"
-      ]
-    },
-    {
-      "id": 690440,
-      "name": "Bradley Hanner",
-      "position": "P",
-      "level": "MLB",
-      "level_since": "2026-09-24",
-      "prior_level": "AAA",
-      "prior_level_since": "2026-09-16",
-      "season": {
-        "w": 7,
-        "l": 3,
-        "g": 51,
-        "gs": 0,
-        "cg": 0,
-        "sho": 0,
-        "sv": 5,
-        "svo": 7,
-        "ip": "64.2",
-        "ip_outs": 194,
-        "h": 56,
-        "r": 23,
-        "er": 22,
-        "hr": 6,
-        "hb": 1,
-        "bb": 26,
-        "so": 76,
-        "era": "3.06",
-        "era_num": 3.0618556701030926,
-        "whip": "1.27",
-        "whip_num": 1.268041237113402,
-        "avg": ".233",
-        "avg_num": 0.23333333333333334
-      },
-      "season_levels": [
-        "MLB",
-        "AAA"
       ]
     },
     {
@@ -2252,6 +2214,81 @@
       "season_levels": [
         "MLB",
         "AAA"
+      ]
+    },
+    {
+      "id": 621074,
+      "name": "Michael Rucker",
+      "position": "P",
+      "level": "MLB",
+      "level_since": "2026-11-30",
+      "prior_level": null,
+      "prior_level_since": null,
+      "season": {
+        "w": 2,
+        "l": 6,
+        "g": 59,
+        "gs": 0,
+        "cg": 0,
+        "sho": 0,
+        "sv": 0,
+        "svo": 3,
+        "ip": "66.1",
+        "ip_outs": 199,
+        "h": 64,
+        "r": 37,
+        "er": 31,
+        "hr": 7,
+        "hb": 3,
+        "bb": 28,
+        "so": 75,
+        "era": "4.21",
+        "era_num": 4.206030150753769,
+        "whip": "1.39",
+        "whip_num": 1.3869346733668342,
+        "avg": ".252",
+        "avg_num": 0.25196850393700787
+      },
+      "season_levels": [
+        "MLB",
+        "AAA"
+      ]
+    },
+    {
+      "id": 621112,
+      "name": "Paul Blackburn",
+      "position": "P",
+      "level": "MLB",
+      "level_since": "2026-12-01",
+      "prior_level": null,
+      "prior_level_since": null,
+      "season": {
+        "w": 7,
+        "l": 3,
+        "g": 62,
+        "gs": 2,
+        "cg": 0,
+        "sho": 0,
+        "sv": 1,
+        "svo": 5,
+        "ip": "85.0",
+        "ip_outs": 255,
+        "h": 59,
+        "r": 19,
+        "er": 15,
+        "hr": 7,
+        "hb": 1,
+        "bb": 33,
+        "so": 69,
+        "era": "1.59",
+        "era_num": 1.588235294117647,
+        "whip": "1.08",
+        "whip_num": 1.0823529411764705,
+        "avg": ".195",
+        "avg_num": 0.19536423841059603
+      },
+      "season_levels": [
+        "MLB"
       ]
     },
     {

@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-01T12:19:00Z",
+  "updated": "2026-12-02T11:01:07Z",
   "season": 2026,
   "window_days": 10,
-  "window_start": "2026-11-21",
-  "window_end": "2026-12-01",
+  "window_start": "2026-11-22",
+  "window_end": "2026-12-02",
   "hitters": [
     {
       "id": 592450,
@@ -998,28 +998,6 @@
       "last_10_levels": []
     },
     {
-      "id": 676609,
-      "name": "José Caballero",
-      "position": "SS",
-      "level": "MLB",
-      "level_since": "2026-05-12",
-      "prior_level": null,
-      "prior_level_since": null,
-      "season": {
-        "ab": 411,
-        "k": 111,
-        "avg": ".231",
-        "ops": ".655",
-        "avg_num": 0.23114355231143552,
-        "ops_num": 0.6547865124991925
-      },
-      "last_10": null,
-      "season_levels": [
-        "MLB"
-      ],
-      "last_10_levels": []
-    },
-    {
       "id": 814269,
       "name": "Kevin Verde",
       "position": "SS",
@@ -1061,6 +1039,28 @@
       "last_10": null,
       "season_levels": [
         "High-A"
+      ],
+      "last_10_levels": []
+    },
+    {
+      "id": 650333,
+      "name": "Luis Arraez",
+      "position": "1B",
+      "level": "MLB",
+      "level_since": "2026-12-01",
+      "prior_level": null,
+      "prior_level_since": null,
+      "season": {
+        "ab": 596,
+        "k": 28,
+        "avg": ".310",
+        "ops": ".765",
+        "avg_num": 0.3104026845637584,
+        "ops_num": 0.7646094662930063
+      },
+      "last_10": null,
+      "season_levels": [
+        "MLB"
       ],
       "last_10_levels": []
     },
