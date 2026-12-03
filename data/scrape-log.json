@@ -2,14 +2,6 @@
   "entries": [
     {
       "timestamp": "2026-11-28T21:05:14Z",
-      "source": "MLB statSplits vl/vr: MLB",
-      "url": "https://statsapi.mlb.com/api/v1/people/{id}/stats?stats=statSplits&sitCodes=vl,vr&sportId={sid}",
-      "status": 200,
-      "items": 68,
-      "note": "ok=68/68"
-    },
-    {
-      "timestamp": "2026-11-28T21:05:14Z",
       "source": "MLB statSplits vl/vr: AAA",
       "url": "https://statsapi.mlb.com/api/v1/people/{id}/stats?stats=statSplits&sitCodes=vl,vr&sportId={sid}",
       "status": 200,
@@ -3998,6 +3990,14 @@
       "url": "https://www.cbssports.com/mlb/teams/NYY/new-york-yankees/transactions/",
       "status": 200,
       "items": 42,
+      "note": "ok"
+    },
+    {
+      "timestamp": "2026-12-03T12:13:31Z",
+      "source": "FanGraphs",
+      "url": "https://www.fangraphs.com/roster-resource/depth-charts/yankees",
+      "status": 200,
+      "items": 24,
       "note": "ok"
     }
   ]
