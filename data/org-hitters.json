@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-02T11:01:07Z",
+  "updated": "2026-12-03T13:25:46Z",
   "season": 2026,
   "window_days": 10,
-  "window_start": "2026-11-22",
-  "window_end": "2026-12-02",
+  "window_start": "2026-11-23",
+  "window_end": "2026-12-03",
   "hitters": [
     {
       "id": 592450,
@@ -750,6 +750,29 @@
       "last_10_levels": []
     },
     {
+      "id": 675659,
+      "name": "Greg Jones",
+      "position": "LF",
+      "level": "AAA",
+      "level_since": "2026-11-24",
+      "prior_level": null,
+      "prior_level_since": null,
+      "season": {
+        "ab": 245,
+        "k": 96,
+        "avg": ".229",
+        "ops": ".648",
+        "avg_num": 0.22857142857142856,
+        "ops_num": 0.6475858636137382
+      },
+      "last_10": null,
+      "season_levels": [
+        "MLB",
+        "AAA"
+      ],
+      "last_10_levels": []
+    },
+    {
       "id": 801307,
       "name": "Gregory Bozzo",
       "position": "C",
@@ -1433,6 +1456,29 @@
       "last_10": null,
       "season_levels": [
         "High-A"
+      ],
+      "last_10_levels": []
+    },
+    {
+      "id": 645302,
+      "name": "Victor Robles",
+      "position": "OF",
+      "level": "AAA",
+      "level_since": "2026-12-01",
+      "prior_level": null,
+      "prior_level_since": null,
+      "season": {
+        "ab": 176,
+        "k": 35,
+        "avg": ".256",
+        "ops": ".653",
+        "avg_num": 0.2556818181818182,
+        "ops_num": 0.6531818181818182
+      },
+      "last_10": null,
+      "season_levels": [
+        "MLB",
+        "AAA"
       ],
       "last_10_levels": []
     },
