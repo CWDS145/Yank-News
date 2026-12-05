@@ -2,14 +2,6 @@
   "entries": [
     {
       "timestamp": "2026-11-30T10:47:20Z",
-      "source": "MLB statSplits vl/vr: High-A",
-      "url": "https://statsapi.mlb.com/api/v1/people/{id}/stats?stats=statSplits&sitCodes=vl,vr&sportId={sid}",
-      "status": 200,
-      "items": 68,
-      "note": "ok=68/68"
-    },
-    {
-      "timestamp": "2026-11-30T10:47:20Z",
       "source": "MLB statSplits vl/vr: Low-A",
       "url": "https://statsapi.mlb.com/api/v1/people/{id}/stats?stats=statSplits&sitCodes=vl,vr&sportId={sid}",
       "status": 200,
@@ -3999,6 +3991,14 @@
       "status": 200,
       "items": 70,
       "note": "ok=70/70"
+    },
+    {
+      "timestamp": "2026-12-05T18:35:08Z",
+      "source": "FanGraphs",
+      "url": "https://www.fangraphs.com/roster-resource/depth-charts/yankees",
+      "status": 200,
+      "items": 24,
+      "note": "ok"
     }
   ]
 }
