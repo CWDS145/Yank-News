@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "timestamp": "2026-11-30T13:06:40Z",
-      "source": "CBS Transactions",
-      "url": "https://www.cbssports.com/mlb/teams/NYY/new-york-yankees/transactions/",
-      "status": 200,
-      "items": 37,
-      "note": "ok"
-    },
-    {
-      "timestamp": "2026-11-30T23:03:53Z",
-      "source": "FanGraphs",
-      "url": "https://www.fangraphs.com/roster-resource/depth-charts/yankees",
-      "status": 200,
-      "items": 24,
-      "note": "ok"
-    },
-    {
       "timestamp": "2026-11-30T23:41:38Z",
       "source": "MLB StatsAPI: team",
       "url": "https://statsapi.mlb.com/api/v1/teams/147?hydrate=record(type=regularSeason),league,division",
@@ -3999,6 +3983,22 @@
       "status": 200,
       "items": 42,
       "note": "ok"
+    },
+    {
+      "timestamp": "2026-12-05T21:44:50Z",
+      "source": "FanGraphs Yankees",
+      "url": "https://www.fangraphs.com/teams/yankees",
+      "status": 200,
+      "items": 0,
+      "note": "selector_miss"
+    },
+    {
+      "timestamp": "2026-12-05T21:44:51Z",
+      "source": "Baseball-Reference Yankees",
+      "url": "https://www.baseball-reference.com/teams/NYY/2026.shtml",
+      "status": 200,
+      "items": 53,
+      "note": "ok | tables: bat_id=players_standard_batting pit_id=players_standard_pitching batters=25 pitchers=28"
     }
   ]
 }
