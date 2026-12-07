@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "timestamp": "2026-12-04T10:08:18Z",
-      "source": "ESPN MLB",
-      "url": "https://www.espn.com/espn/rss/mlb/news",
-      "status": 202,
-      "items": 0,
-      "note": "http_error"
-    },
-    {
       "timestamp": "2026-12-04T10:08:19Z",
       "source": "CBS Sports MLB",
       "url": "https://www.cbssports.com/rss/headlines/mlb/",
@@ -3999,6 +3991,14 @@
       "status": 200,
       "items": 70,
       "note": "ok=70/70"
+    },
+    {
+      "timestamp": "2026-12-07T23:31:15Z",
+      "source": "FanGraphs",
+      "url": "https://www.fangraphs.com/roster-resource/depth-charts/yankees",
+      "status": 200,
+      "items": 24,
+      "note": "ok"
     }
   ]
 }
