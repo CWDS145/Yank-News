@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T10:15:26Z",
+  "updated": "2026-12-08T22:00:54Z",
   "count": 40,
   "items": [
     {
@@ -29,8 +29,8 @@
     {
       "date": "2026-11-30",
       "type": "signed",
-      "player": "Jonathan Loaisiga",
-      "description": "Signed as Free Agent  ( 2027-2028; Opt 2029)(two-year contract)"
+      "player": "Paul Blackburn",
+      "description": "Signed as Free Agent  ( 2027-2028)(two-year contract)"
     },
     {
       "date": "2026-11-30",
@@ -46,21 +46,15 @@
     },
     {
       "date": "2026-11-30",
-      "type": "",
-      "player": "Philip Abner",
-      "description": "Acquired Off Waivers From Washington"
+      "type": "signed",
+      "player": "Jonathan Loaisiga",
+      "description": "Signed as Free Agent  ( 2027-2028; Opt 2029)(two-year contract)"
     },
     {
       "date": "2026-11-30",
-      "type": "signed",
-      "player": "Paul Blackburn",
-      "description": "Signed as Free Agent  ( 2027-2028)(two-year contract)"
-    },
-    {
-      "date": "2026-11-24",
-      "type": "signed",
-      "player": "Tim Hill",
-      "description": "Signed as Free Agent  ( 2027; Opt 2028)(one-year contract)"
+      "type": "",
+      "player": "Philip Abner",
+      "description": "Acquired Off Waivers From Washington"
     },
     {
       "date": "2026-11-24",
@@ -69,10 +63,10 @@
       "description": "Signed as Free Agent  ( 2027; Opt 2028)(one-year contract)"
     },
     {
-      "date": "2026-11-20",
-      "type": "",
-      "player": "Luis Gil",
-      "description": "Not Offered Contract and Became Free Agent (non-tendered)"
+      "date": "2026-11-24",
+      "type": "signed",
+      "player": "Tim Hill",
+      "description": "Signed as Free Agent  ( 2027; Opt 2028)(one-year contract)"
     },
     {
       "date": "2026-11-20",
@@ -81,10 +75,16 @@
       "description": "Not Offered Contract and Became Free Agent (non-tendered)"
     },
     {
-      "date": "2026-11-17",
+      "date": "2026-11-20",
       "type": "",
-      "player": "Chase Hampton",
-      "description": "Acquired Off Waivers From Baltimore"
+      "player": "Luis Gil",
+      "description": "Not Offered Contract and Became Free Agent (non-tendered)"
+    },
+    {
+      "date": "2026-11-17",
+      "type": "purchased",
+      "player": "Kyle Carr",
+      "description": "Purchased From Minors"
     },
     {
       "date": "2026-11-17",
@@ -106,15 +106,15 @@
     },
     {
       "date": "2026-11-17",
-      "type": "purchased",
-      "player": "Kyle Carr",
-      "description": "Purchased From Minors"
+      "type": "",
+      "player": "Chase Hampton",
+      "description": "Acquired Off Waivers From Baltimore"
     },
     {
       "date": "2026-11-02",
       "type": "",
-      "player": "Elijah Morgan",
-      "description": "Declared Free Agency"
+      "player": "Fernando Cruz",
+      "description": "Removed From 60-Day IL (Right elbow discomfort)"
     },
     {
       "date": "2026-11-02",
@@ -125,13 +125,37 @@
     {
       "date": "2026-11-02",
       "type": "",
-      "player": "Justin Topa",
+      "player": "Adam Kloffenstein",
       "description": "Declared Free Agency"
     },
     {
       "date": "2026-11-02",
       "type": "",
-      "player": "Adam Kloffenstein",
+      "player": "Jarred Kelenic",
+      "description": "Declared Free Agency"
+    },
+    {
+      "date": "2026-11-02",
+      "type": "",
+      "player": "Elijah Morgan",
+      "description": "Declared Free Agency"
+    },
+    {
+      "date": "2026-11-02",
+      "type": "",
+      "player": "Alexander Cornielle",
+      "description": "Declared Free Agency"
+    },
+    {
+      "date": "2026-11-02",
+      "type": "",
+      "player": "Kervin Castro",
+      "description": "Removed From 60-Day IL (Right elbow neuritis)"
+    },
+    {
+      "date": "2026-11-02",
+      "type": "",
+      "player": "Justin Topa",
       "description": "Declared Free Agency"
     },
     {
@@ -149,37 +173,13 @@
     {
       "date": "2026-11-02",
       "type": "",
-      "player": "Jarred Kelenic",
-      "description": "Declared Free Agency"
-    },
-    {
-      "date": "2026-11-02",
-      "type": "",
       "player": "David Bednar",
       "description": "Tendered Qualifying Offer (accepted)"
     },
     {
-      "date": "2026-11-02",
-      "type": "",
-      "player": "Alexander Cornielle",
-      "description": "Declared Free Agency"
-    },
-    {
-      "date": "2026-11-02",
-      "type": "",
-      "player": "Kervin Castro",
-      "description": "Removed From 60-Day IL (Right elbow neuritis)"
-    },
-    {
-      "date": "2026-11-02",
-      "type": "",
-      "player": "Fernando Cruz",
-      "description": "Removed From 60-Day IL (Right elbow discomfort)"
-    },
-    {
       "date": "2026-10-29",
       "type": "",
-      "player": "David Bednar",
+      "player": "Paul Blackburn",
       "description": "Declared Free Agency"
     },
     {
@@ -191,7 +191,7 @@
     {
       "date": "2026-10-29",
       "type": "",
-      "player": "Paul Blackburn",
+      "player": "David Bednar",
       "description": "Declared Free Agency"
     },
     {
@@ -203,13 +203,25 @@
     {
       "date": "2026-10-29",
       "type": "",
-      "player": "Amed Rosario",
+      "player": "Trent Grisham",
       "description": "Declared Free Agency"
     },
     {
       "date": "2026-10-29",
       "type": "",
-      "player": "Trent Grisham",
+      "player": "Ryan Yarbrough",
+      "description": "Declared Free Agency"
+    },
+    {
+      "date": "2026-10-29",
+      "type": "",
+      "player": "Mitch Garver",
+      "description": "Retired"
+    },
+    {
+      "date": "2026-10-29",
+      "type": "",
+      "player": "Amed Rosario",
       "description": "Declared Free Agency"
     },
     {
@@ -229,18 +241,6 @@
       "type": "",
       "player": "Michael Fulmer",
       "description": "Declared Free Agency"
-    },
-    {
-      "date": "2026-10-29",
-      "type": "",
-      "player": "Ryan Yarbrough",
-      "description": "Declared Free Agency"
-    },
-    {
-      "date": "2026-10-29",
-      "type": "",
-      "player": "Mitch Garver",
-      "description": "Retired"
     }
   ]
 }
