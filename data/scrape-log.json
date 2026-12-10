@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "timestamp": "2026-12-05T22:50:43Z",
-      "source": "MLB StatsAPI: schedule",
-      "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=147&startDate=2026-11-28&endDate=2026-12-12",
-      "status": 200,
-      "items": 0,
-      "note": "ok"
-    },
-    {
-      "timestamp": "2026-12-05T22:50:43Z",
-      "source": "MLB StatsAPI: team batting",
-      "url": "https://statsapi.mlb.com/api/v1/teams/stats?season=2026&stats=season&group=hitting&teamId=147",
-      "status": 200,
-      "items": 1,
-      "note": "ok"
-    },
-    {
       "timestamp": "2026-12-05T22:50:44Z",
       "source": "MLB StatsAPI: team pitching",
       "url": "https://statsapi.mlb.com/api/v1/teams/stats?season=2026&stats=season&group=pitching&teamId=147",
@@ -3999,6 +3983,22 @@
       "status": 200,
       "items": 69,
       "note": "ok=69/69"
+    },
+    {
+      "timestamp": "2026-12-10T04:55:19Z",
+      "source": "FanGraphs Yankees",
+      "url": "https://www.fangraphs.com/teams/yankees",
+      "status": 200,
+      "items": 0,
+      "note": "selector_miss"
+    },
+    {
+      "timestamp": "2026-12-10T04:55:20Z",
+      "source": "Baseball-Reference Yankees",
+      "url": "https://www.baseball-reference.com/teams/NYY/2026.shtml",
+      "status": 200,
+      "items": 53,
+      "note": "ok | tables: bat_id=players_standard_batting pit_id=players_standard_pitching batters=25 pitchers=28"
     }
   ]
 }
