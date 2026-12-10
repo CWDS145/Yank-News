@@ -2,14 +2,6 @@
   "entries": [
     {
       "timestamp": "2026-12-05T16:36:24Z",
-      "source": "MLB MiLB: SWB player stats",
-      "url": "<bulk: 17 players>",
-      "status": 200,
-      "items": 15,
-      "note": "ok"
-    },
-    {
-      "timestamp": "2026-12-05T16:36:24Z",
       "source": "MLB MiLB: SOM roster",
       "url": "https://statsapi.mlb.com/api/v1/teams/1956/roster?rosterType=active&season=2026",
       "status": 200,
@@ -3998,6 +3990,14 @@
       "url": "https://www.cbssports.com/mlb/teams/NYY/new-york-yankees/transactions/",
       "status": 200,
       "items": 40,
+      "note": "ok"
+    },
+    {
+      "timestamp": "2026-12-10T00:31:42Z",
+      "source": "FanGraphs",
+      "url": "https://www.fangraphs.com/roster-resource/depth-charts/yankees",
+      "status": 200,
+      "items": 24,
       "note": "ok"
     }
   ]
