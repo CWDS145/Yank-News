@@ -1,7 +1,45 @@
 {
-  "updated": "2026-12-09T12:56:10Z",
+  "updated": "2026-12-10T03:55:36Z",
   "season": 2026,
   "pitchers": [
+    {
+      "id": 806672,
+      "name": "Alix Hernandez",
+      "position": "P",
+      "level": "AAA",
+      "level_since": "2026-12-09",
+      "prior_level": null,
+      "prior_level_since": null,
+      "season": {
+        "w": 7,
+        "l": 3,
+        "g": 35,
+        "gs": 0,
+        "cg": 0,
+        "sho": 0,
+        "sv": 3,
+        "svo": 9,
+        "ip": "63.1",
+        "ip_outs": 190,
+        "h": 52,
+        "r": 39,
+        "er": 30,
+        "hr": 11,
+        "hb": 3,
+        "bb": 26,
+        "so": 79,
+        "era": "4.26",
+        "era_num": 4.2631578947368425,
+        "whip": "1.23",
+        "whip_num": 1.231578947368421,
+        "avg": ".219",
+        "avg_num": 0.21940928270042195
+      },
+      "season_levels": [
+        "High-A",
+        "Low-A"
+      ]
+    },
     {
       "id": 702098,
       "name": "Allen Facundo",
@@ -957,43 +995,6 @@
       ]
     },
     {
-      "id": 702130,
-      "name": "Danny Watson",
-      "position": "P",
-      "level": "AAA",
-      "level_since": "2026-03-26",
-      "prior_level": null,
-      "prior_level_since": null,
-      "season": {
-        "w": 4,
-        "l": 4,
-        "g": 43,
-        "gs": 2,
-        "cg": 0,
-        "sho": 0,
-        "sv": 3,
-        "svo": 3,
-        "ip": "52.1",
-        "ip_outs": 157,
-        "h": 41,
-        "r": 35,
-        "er": 29,
-        "hr": 6,
-        "hb": 12,
-        "bb": 23,
-        "so": 59,
-        "era": "4.99",
-        "era_num": 4.987261146496815,
-        "whip": "1.22",
-        "whip_num": 1.2229299363057324,
-        "avg": ".215",
-        "avg_num": 0.21465968586387435
-      },
-      "season_levels": [
-        "AAA"
-      ]
-    },
-    {
       "id": 670280,
       "name": "David Bednar",
       "position": "P",
@@ -1216,43 +1217,6 @@
       },
       "season_levels": [
         "High-A"
-      ]
-    },
-    {
-      "id": 687280,
-      "name": "Geoffrey Gilbert",
-      "position": "P",
-      "level": "AA",
-      "level_since": "2026-05-16",
-      "prior_level": null,
-      "prior_level_since": null,
-      "season": {
-        "w": 6,
-        "l": 2,
-        "g": 30,
-        "gs": 1,
-        "cg": 0,
-        "sho": 0,
-        "sv": 1,
-        "svo": 2,
-        "ip": "39.2",
-        "ip_outs": 119,
-        "h": 21,
-        "r": 17,
-        "er": 16,
-        "hr": 7,
-        "hb": 2,
-        "bb": 22,
-        "so": 47,
-        "era": "3.63",
-        "era_num": 3.630252100840336,
-        "whip": "1.08",
-        "whip_num": 1.084033613445378,
-        "avg": ".157",
-        "avg_num": 0.15671641791044777
-      },
-      "season_levels": [
-        "AA"
       ]
     },
     {
@@ -1815,43 +1779,6 @@
       },
       "season_levels": [
         "Low-A"
-      ]
-    },
-    {
-      "id": 675502,
-      "name": "Kelly Austin",
-      "position": "P",
-      "level": "AA",
-      "level_since": null,
-      "prior_level": null,
-      "prior_level_since": null,
-      "season": {
-        "w": 5,
-        "l": 3,
-        "g": 43,
-        "gs": 1,
-        "cg": 0,
-        "sho": 0,
-        "sv": 4,
-        "svo": 7,
-        "ip": "57.1",
-        "ip_outs": 172,
-        "h": 41,
-        "r": 26,
-        "er": 23,
-        "hr": 8,
-        "hb": 2,
-        "bb": 21,
-        "so": 62,
-        "era": "3.61",
-        "era_num": 3.61046511627907,
-        "whip": "1.08",
-        "whip_num": 1.0813953488372092,
-        "avg": ".195",
-        "avg_num": 0.19523809523809524
-      },
-      "season_levels": [
-        "AA"
       ]
     },
     {
@@ -2704,44 +2631,6 @@
       ]
     },
     {
-      "id": 815587,
-      "name": "Trent Sellers",
-      "position": "P",
-      "level": "AA",
-      "level_since": "2026-08-27",
-      "prior_level": "AAA",
-      "prior_level_since": "2026-08-23",
-      "season": {
-        "w": 4,
-        "l": 4,
-        "g": 31,
-        "gs": 11,
-        "cg": 0,
-        "sho": 0,
-        "sv": 2,
-        "svo": 3,
-        "ip": "79.1",
-        "ip_outs": 238,
-        "h": 79,
-        "r": 48,
-        "er": 40,
-        "hr": 10,
-        "hb": 5,
-        "bb": 50,
-        "so": 105,
-        "era": "4.54",
-        "era_num": 4.53781512605042,
-        "whip": "1.63",
-        "whip_num": 1.6260504201680672,
-        "avg": ".257",
-        "avg_num": 0.25732899022801303
-      },
-      "season_levels": [
-        "AAA",
-        "AA"
-      ]
-    },
-    {
       "id": 683332,
       "name": "Tyler Boudreau",
       "position": "P",
@@ -3042,43 +2931,6 @@
         "AA",
         "High-A",
         "Low-A"
-      ]
-    },
-    {
-      "id": 684725,
-      "name": "Zach Messinger",
-      "position": "P",
-      "level": "AAA",
-      "level_since": "2026-03-26",
-      "prior_level": null,
-      "prior_level_since": null,
-      "season": {
-        "w": 9,
-        "l": 1,
-        "g": 42,
-        "gs": 1,
-        "cg": 0,
-        "sho": 0,
-        "sv": 2,
-        "svo": 4,
-        "ip": "72.2",
-        "ip_outs": 218,
-        "h": 47,
-        "r": 30,
-        "er": 27,
-        "hr": 7,
-        "hb": 5,
-        "bb": 34,
-        "so": 70,
-        "era": "3.34",
-        "era_num": 3.3440366972477062,
-        "whip": "1.11",
-        "whip_num": 1.114678899082569,
-        "avg": ".181",
-        "avg_num": 0.18146718146718147
-      },
-      "season_levels": [
-        "AAA"
       ]
     }
   ]

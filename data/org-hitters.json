@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-09T12:49:54Z",
+  "updated": "2026-12-10T03:49:13Z",
   "season": 2026,
   "window_days": 10,
-  "window_start": "2026-11-29",
-  "window_end": "2026-12-09",
+  "window_start": "2026-11-30",
+  "window_end": "2026-12-10",
   "hitters": [
     {
       "id": 592450,
@@ -790,29 +790,6 @@
       },
       "last_10": null,
       "season_levels": [
-        "Low-A"
-      ],
-      "last_10_levels": []
-    },
-    {
-      "id": 694215,
-      "name": "Hans Montero",
-      "position": "3B",
-      "level": "High-A",
-      "level_since": "2026-08-11",
-      "prior_level": null,
-      "prior_level_since": null,
-      "season": {
-        "ab": 398,
-        "k": 118,
-        "avg": ".239",
-        "ops": ".781",
-        "avg_num": 0.23869346733668342,
-        "ops_num": 0.7810324916508007
-      },
-      "last_10": null,
-      "season_levels": [
-        "High-A",
         "Low-A"
       ],
       "last_10_levels": []
