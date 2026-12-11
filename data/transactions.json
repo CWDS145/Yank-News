@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T10:40:08Z",
+  "updated": "2026-12-11T04:12:50Z",
   "count": 40,
   "items": [
     {
@@ -7,6 +7,12 @@
       "type": "signed",
       "player": "Greg Jones",
       "description": "Signed to a Minor League Contract"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "designated",
+      "player": "Bradley Hanner",
+      "description": "Designated for Assignment"
     },
     {
       "date": "2026-12-01",
@@ -19,18 +25,6 @@
       "type": "signed",
       "player": "Luis Arraez",
       "description": "Signed as Free Agent  ( 2027-2029)(three-year contract)"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "designated",
-      "player": "Bradley Hanner",
-      "description": "Designated for Assignment"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "traded",
-      "player": "Michael Rucker",
-      "description": "Traded From Seattle (for SS Jose Caballero, three-player deal)"
     },
     {
       "date": "2026-11-30",
@@ -49,6 +43,12 @@
       "type": "outrighted",
       "player": "Chase Hampton",
       "description": "Outrighted to Minors"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "traded",
+      "player": "Michael Rucker",
+      "description": "Traded From Seattle (for SS Jose Caballero, three-player deal)"
     },
     {
       "date": "2026-11-30",
@@ -89,13 +89,13 @@
     {
       "date": "2026-11-17",
       "type": "purchased",
-      "player": "Kyle Carr",
+      "player": "Carlos Lagrange",
       "description": "Purchased From Minors"
     },
     {
       "date": "2026-11-17",
       "type": "purchased",
-      "player": "Carlos Lagrange",
+      "player": "Kyle Carr",
       "description": "Purchased From Minors"
     },
     {
@@ -119,14 +119,14 @@
     {
       "date": "2026-11-02",
       "type": "",
-      "player": "Duke Ellis",
+      "player": "Jarred Kelenic",
       "description": "Declared Free Agency"
     },
     {
       "date": "2026-11-02",
       "type": "",
-      "player": "Kervin Castro",
-      "description": "Removed From 60-Day IL (Right elbow neuritis)"
+      "player": "Alexander Cornielle",
+      "description": "Declared Free Agency"
     },
     {
       "date": "2026-11-02",
@@ -155,19 +155,19 @@
     {
       "date": "2026-11-02",
       "type": "",
-      "player": "Jarred Kelenic",
+      "player": "Kervin Castro",
+      "description": "Removed From 60-Day IL (Right elbow neuritis)"
+    },
+    {
+      "date": "2026-11-02",
+      "type": "",
+      "player": "Duke Ellis",
       "description": "Declared Free Agency"
     },
     {
       "date": "2026-11-02",
       "type": "",
       "player": "Adam Kloffenstein",
-      "description": "Declared Free Agency"
-    },
-    {
-      "date": "2026-11-02",
-      "type": "",
-      "player": "Alexander Cornielle",
       "description": "Declared Free Agency"
     },
     {
@@ -185,13 +185,31 @@
     {
       "date": "2026-10-29",
       "type": "",
+      "player": "David Bednar",
+      "description": "Declared Free Agency"
+    },
+    {
+      "date": "2026-10-29",
+      "type": "",
       "player": "Tim Hill",
       "description": "Declared Free Agency"
     },
     {
       "date": "2026-10-29",
       "type": "",
-      "player": "David Bednar",
+      "player": "Ryan Yarbrough",
+      "description": "Declared Free Agency"
+    },
+    {
+      "date": "2026-10-29",
+      "type": "",
+      "player": "Mitch Garver",
+      "description": "Retired"
+    },
+    {
+      "date": "2026-10-29",
+      "type": "",
+      "player": "Trent Grisham",
       "description": "Declared Free Agency"
     },
     {
@@ -222,24 +240,6 @@
       "date": "2026-10-29",
       "type": "",
       "player": "Amed Rosario",
-      "description": "Declared Free Agency"
-    },
-    {
-      "date": "2026-10-29",
-      "type": "",
-      "player": "Ryan Yarbrough",
-      "description": "Declared Free Agency"
-    },
-    {
-      "date": "2026-10-29",
-      "type": "",
-      "player": "Mitch Garver",
-      "description": "Retired"
-    },
-    {
-      "date": "2026-10-29",
-      "type": "",
-      "player": "Trent Grisham",
       "description": "Declared Free Agency"
     }
   ]
