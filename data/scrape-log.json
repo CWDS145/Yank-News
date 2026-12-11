@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "timestamp": "2026-12-06T03:55:10Z",
-      "source": "MLB StatsAPI: team pitching",
-      "url": "https://statsapi.mlb.com/api/v1/teams/stats?season=2026&stats=season&group=pitching&teamId=147",
-      "status": 200,
-      "items": 1,
-      "note": "ok"
-    },
-    {
       "timestamp": "2026-12-06T03:55:14Z",
       "source": "MLB StatsAPI: player stats",
       "url": "<bulk>",
@@ -3999,6 +3991,14 @@
       "status": 200,
       "items": 69,
       "note": "ok=69/69"
+    },
+    {
+      "timestamp": "2026-12-11T02:59:45Z",
+      "source": "FanGraphs",
+      "url": "https://www.fangraphs.com/roster-resource/depth-charts/yankees",
+      "status": 200,
+      "items": 24,
+      "note": "ok"
     }
   ]
 }
