@@ -2,14 +2,6 @@
   "entries": [
     {
       "timestamp": "2026-12-07T02:53:24Z",
-      "source": "Baseball Savant: expected_pitching",
-      "url": "https://baseballsavant.mlb.com/leaderboard/expected_statistics?type=pitcher&year=2026&team=147&csv=true",
-      "status": 200,
-      "items": 13,
-      "note": "ok"
-    },
-    {
-      "timestamp": "2026-12-07T02:53:24Z",
       "source": "Baseball Savant: statcast_batting",
       "url": "https://baseballsavant.mlb.com/leaderboard/statcast?type=batter&year=2026&team=147&min=q&csv=true",
       "status": 200,
@@ -3999,6 +3991,14 @@
       "status": 200,
       "items": 69,
       "note": "ok=69/69"
+    },
+    {
+      "timestamp": "2026-12-13T01:45:06Z",
+      "source": "FanGraphs",
+      "url": "https://www.fangraphs.com/roster-resource/depth-charts/yankees",
+      "status": 200,
+      "items": 24,
+      "note": "ok"
     }
   ]
 }
