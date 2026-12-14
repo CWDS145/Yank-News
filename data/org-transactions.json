@@ -1,18 +1,44 @@
 {
-  "updated": "2026-12-13T23:13:19Z",
+  "updated": "2026-12-14T10:48:10Z",
   "items": [
     {
-      "id": 952334,
+      "id": 952585,
+      "date": "2026-12-13",
+      "type_code": "TR",
+      "type_desc": "Trade",
+      "player_id": null,
+      "player": null,
+      "from_team_id": 147,
+      "to_team_id": 137,
+      "from": "New York Yankees",
+      "to": "San Francisco Giants",
+      "description": "San Francisco Giants traded RF Evan Estevez and RHP Jose Trevizo to New York Yankees for cash."
+    },
+    {
+      "id": 952326,
       "date": "2026-12-09",
       "type_code": "R5M",
       "type_desc": "Rule 5 Draft Minors",
-      "player_id": 806672,
-      "player": "Alix Hernandez",
-      "from_team_id": 137,
-      "to_team_id": 147,
-      "from": "San Francisco Giants",
-      "to": "New York Yankees",
-      "description": "New York Yankees purchased contract of RHP Alix Hernandez  in the Rule 5 Draft, AAA Phase."
+      "player_id": 702130,
+      "player": "Danny Watson",
+      "from_team_id": 147,
+      "to_team_id": 143,
+      "from": "New York Yankees",
+      "to": "Philadelphia Phillies",
+      "description": "Philadelphia Phillies purchased contract of RHP Danny Watson  in the Rule 5 Draft, AAA Phase."
+    },
+    {
+      "id": 952282,
+      "date": "2026-12-09",
+      "type_code": "R5M",
+      "type_desc": "Rule 5 Draft Minors",
+      "player_id": 815587,
+      "player": "Trent Sellers",
+      "from_team_id": 147,
+      "to_team_id": 142,
+      "from": "New York Yankees",
+      "to": "Minnesota Twins",
+      "description": "Minnesota Twins purchased contract of RHP Trent Sellers  in the Rule 5 Draft, AAA Phase."
     },
     {
       "id": 952227,
@@ -41,30 +67,30 @@
       "description": "Pittsburgh Pirates purchased contract of 3B Hans Montero  in the Rule 5 Draft, AAA Phase."
     },
     {
-      "id": 952282,
+      "id": 952316,
       "date": "2026-12-09",
       "type_code": "R5M",
       "type_desc": "Rule 5 Draft Minors",
-      "player_id": 815587,
-      "player": "Trent Sellers",
+      "player_id": 687280,
+      "player": "Geoffrey Gilbert",
       "from_team_id": 147,
-      "to_team_id": 142,
+      "to_team_id": 114,
       "from": "New York Yankees",
-      "to": "Minnesota Twins",
-      "description": "Minnesota Twins purchased contract of RHP Trent Sellers  in the Rule 5 Draft, AAA Phase."
+      "to": "Cleveland Guardians",
+      "description": "Cleveland Guardians purchased contract of LHP Geoffrey Gilbert  in the Rule 5 Draft, AAA Phase."
     },
     {
-      "id": 952326,
+      "id": 952334,
       "date": "2026-12-09",
       "type_code": "R5M",
       "type_desc": "Rule 5 Draft Minors",
-      "player_id": 702130,
-      "player": "Danny Watson",
-      "from_team_id": 147,
-      "to_team_id": 143,
-      "from": "New York Yankees",
-      "to": "Philadelphia Phillies",
-      "description": "Philadelphia Phillies purchased contract of RHP Danny Watson  in the Rule 5 Draft, AAA Phase."
+      "player_id": 806672,
+      "player": "Alix Hernandez",
+      "from_team_id": 137,
+      "to_team_id": 147,
+      "from": "San Francisco Giants",
+      "to": "New York Yankees",
+      "description": "New York Yankees purchased contract of RHP Alix Hernandez  in the Rule 5 Draft, AAA Phase."
     },
     {
       "id": 952280,
@@ -80,43 +106,17 @@
       "description": "Minnesota Twins purchased contract of RHP Kelly Austin  in the Rule 5 Draft, AAA Phase."
     },
     {
-      "id": 952316,
-      "date": "2026-12-09",
-      "type_code": "R5M",
-      "type_desc": "Rule 5 Draft Minors",
-      "player_id": 687280,
-      "player": "Geoffrey Gilbert",
-      "from_team_id": 147,
-      "to_team_id": 114,
-      "from": "New York Yankees",
-      "to": "Cleveland Guardians",
-      "description": "Cleveland Guardians purchased contract of LHP Geoffrey Gilbert  in the Rule 5 Draft, AAA Phase."
-    },
-    {
-      "id": 951612,
+      "id": 951563,
       "date": "2026-12-01",
       "type_code": "SFA",
       "type_desc": "Signed as Free Agent",
-      "player_id": 621112,
-      "player": "Paul Blackburn",
+      "player_id": 650333,
+      "player": "Luis Arraez",
       "from_team_id": null,
       "to_team_id": 147,
       "from": null,
       "to": "New York Yankees",
-      "description": "New York Yankees signed free agent RHP Paul Blackburn."
-    },
-    {
-      "id": 951638,
-      "date": "2026-12-01",
-      "type_code": "DES",
-      "type_desc": "Designated for Assignment",
-      "player_id": 690440,
-      "player": "Bradley Hanner",
-      "from_team_id": null,
-      "to_team_id": 147,
-      "from": null,
-      "to": "New York Yankees",
-      "description": "New York Yankees designated RHP Bradley Hanner for assignment."
+      "description": "New York Yankees signed free agent 1B Luis Arraez."
     },
     {
       "id": 951781,
@@ -132,17 +132,30 @@
       "description": "New York Yankees signed free agent OF Victor Robles to a minor league contract."
     },
     {
-      "id": 951563,
+      "id": 951638,
       "date": "2026-12-01",
-      "type_code": "SFA",
-      "type_desc": "Signed as Free Agent",
-      "player_id": 650333,
-      "player": "Luis Arraez",
+      "type_code": "DES",
+      "type_desc": "Designated for Assignment",
+      "player_id": 690440,
+      "player": "Bradley Hanner",
       "from_team_id": null,
       "to_team_id": 147,
       "from": null,
       "to": "New York Yankees",
-      "description": "New York Yankees signed free agent 1B Luis Arraez."
+      "description": "New York Yankees designated RHP Bradley Hanner for assignment."
+    },
+    {
+      "id": 951612,
+      "date": "2026-12-01",
+      "type_code": "SFA",
+      "type_desc": "Signed as Free Agent",
+      "player_id": 621112,
+      "player": "Paul Blackburn",
+      "from_team_id": null,
+      "to_team_id": 147,
+      "from": null,
+      "to": "New York Yankees",
+      "description": "New York Yankees signed free agent RHP Paul Blackburn."
     },
     {
       "id": 951438,
@@ -158,17 +171,17 @@
       "description": "New York Yankees signed free agent RHP Kosei Hiroike to a minor league contract."
     },
     {
-      "id": 951468,
+      "id": 951437,
       "date": "2026-11-30",
-      "type_code": "TR",
-      "type_desc": "Trade",
-      "player_id": 621074,
-      "player": "Michael Rucker",
-      "from_team_id": 136,
+      "type_code": "CLW",
+      "type_desc": "Claimed Off Waivers",
+      "player_id": 691769,
+      "player": "Philip Abner",
+      "from_team_id": 120,
       "to_team_id": 147,
-      "from": "Seattle Mariners",
+      "from": "Washington Nationals",
       "to": "New York Yankees",
-      "description": "New York Yankees traded SS José Caballero to Seattle Mariners for RHP Michael Rucker and RHP Nathan Taylor."
+      "description": "New York Yankees claimed LHP Philip Abner off waivers from Washington Nationals."
     },
     {
       "id": 951436,
@@ -184,56 +197,17 @@
       "description": "New York Yankees sent RHP Chase Hampton outright to Scranton/Wilkes-Barre Highlanders."
     },
     {
-      "id": 951437,
+      "id": 951468,
       "date": "2026-11-30",
-      "type_code": "CLW",
-      "type_desc": "Claimed Off Waivers",
-      "player_id": 691769,
-      "player": "Philip Abner",
-      "from_team_id": 120,
-      "to_team_id": 147,
-      "from": "Washington Nationals",
-      "to": "New York Yankees",
-      "description": "New York Yankees claimed LHP Philip Abner off waivers from Washington Nationals."
-    },
-    {
-      "id": 951671,
-      "date": "2026-11-25",
-      "type_code": "SFA",
-      "type_desc": "Signed as Free Agent",
-      "player_id": 845277,
-      "player": "Adrian Rodriguez",
-      "from_team_id": null,
-      "to_team_id": 147,
-      "from": null,
-      "to": "New York Yankees",
-      "description": "New York Yankees signed free agent RHP Adrian Rodriguez to a minor league contract."
-    },
-    {
-      "id": 951125,
-      "date": "2026-11-25",
-      "type_code": "SFA",
-      "type_desc": "Signed as Free Agent",
-      "player_id": 642528,
-      "player": "Jonathan Loáisiga",
-      "from_team_id": null,
-      "to_team_id": 147,
-      "from": null,
-      "to": "New York Yankees",
-      "description": "New York Yankees signed free agent RHP Jonathan Loáisiga."
-    },
-    {
-      "id": 951661,
-      "date": "2026-11-25",
-      "type_code": "SFA",
-      "type_desc": "Signed as Free Agent",
-      "player_id": 845269,
-      "player": "Yander Melendez",
-      "from_team_id": null,
-      "to_team_id": 147,
-      "from": null,
-      "to": "New York Yankees",
-      "description": "New York Yankees signed free agent RHP Yander Melendez to a minor league contract."
+      "type_code": "TR",
+      "type_desc": "Trade",
+      "player_id": 676609,
+      "player": "José Caballero",
+      "from_team_id": 147,
+      "to_team_id": 136,
+      "from": "New York Yankees",
+      "to": "Seattle Mariners",
+      "description": "New York Yankees traded SS José Caballero to Seattle Mariners for RHP Michael Rucker and RHP Nathan Taylor."
     },
     {
       "id": 951665,
@@ -249,30 +223,43 @@
       "description": "New York Yankees signed free agent LHP Luis Pineda to a minor league contract."
     },
     {
-      "id": 950958,
-      "date": "2026-11-24",
+      "id": 951125,
+      "date": "2026-11-25",
       "type_code": "SFA",
       "type_desc": "Signed as Free Agent",
-      "player_id": 608718,
-      "player": "Brent Suter",
+      "player_id": 642528,
+      "player": "Jonathan Loáisiga",
       "from_team_id": null,
       "to_team_id": 147,
       "from": null,
       "to": "New York Yankees",
-      "description": "New York Yankees signed free agent LHP Brent Suter."
+      "description": "New York Yankees signed free agent RHP Jonathan Loáisiga."
     },
     {
-      "id": 950957,
-      "date": "2026-11-24",
+      "id": 951671,
+      "date": "2026-11-25",
       "type_code": "SFA",
       "type_desc": "Signed as Free Agent",
-      "player_id": 657612,
-      "player": "Tim Hill",
+      "player_id": 845277,
+      "player": "Adrian Rodriguez",
       "from_team_id": null,
       "to_team_id": 147,
       "from": null,
       "to": "New York Yankees",
-      "description": "New York Yankees signed free agent LHP Tim Hill."
+      "description": "New York Yankees signed free agent RHP Adrian Rodriguez to a minor league contract."
+    },
+    {
+      "id": 951661,
+      "date": "2026-11-25",
+      "type_code": "SFA",
+      "type_desc": "Signed as Free Agent",
+      "player_id": 845269,
+      "player": "Yander Melendez",
+      "from_team_id": null,
+      "to_team_id": 147,
+      "from": null,
+      "to": "New York Yankees",
+      "description": "New York Yankees signed free agent RHP Yander Melendez to a minor league contract."
     },
     {
       "id": 951779,
@@ -288,17 +275,30 @@
       "description": "New York Yankees signed free agent LF Greg Jones to a minor league contract."
     },
     {
-      "id": 951114,
-      "date": "2026-11-23",
+      "id": 950957,
+      "date": "2026-11-24",
       "type_code": "SFA",
       "type_desc": "Signed as Free Agent",
-      "player_id": 845257,
-      "player": "Yonerson Garcia",
+      "player_id": 657612,
+      "player": "Tim Hill",
       "from_team_id": null,
       "to_team_id": 147,
       "from": null,
       "to": "New York Yankees",
-      "description": "New York Yankees signed free agent LHP Yonerson Garcia to a minor league contract."
+      "description": "New York Yankees signed free agent LHP Tim Hill."
+    },
+    {
+      "id": 950958,
+      "date": "2026-11-24",
+      "type_code": "SFA",
+      "type_desc": "Signed as Free Agent",
+      "player_id": 608718,
+      "player": "Brent Suter",
+      "from_team_id": null,
+      "to_team_id": 147,
+      "from": null,
+      "to": "New York Yankees",
+      "description": "New York Yankees signed free agent LHP Brent Suter."
     },
     {
       "id": 951120,
@@ -312,6 +312,19 @@
       "from": null,
       "to": "New York Yankees",
       "description": "New York Yankees signed free agent LHP Diego Rincones to a minor league contract."
+    },
+    {
+      "id": 951114,
+      "date": "2026-11-23",
+      "type_code": "SFA",
+      "type_desc": "Signed as Free Agent",
+      "player_id": 845257,
+      "player": "Yonerson Garcia",
+      "from_team_id": null,
+      "to_team_id": 147,
+      "from": null,
+      "to": "New York Yankees",
+      "description": "New York Yankees signed free agent LHP Yonerson Garcia to a minor league contract."
     },
     {
       "id": 950777,
@@ -353,19 +366,6 @@
       "description": "New York Yankees signed free agent RHP David Bednar."
     },
     {
-      "id": 950411,
-      "date": "2026-11-17",
-      "type_code": "SE",
-      "type_desc": "Selected",
-      "player_id": 682003,
-      "player": "Garrett Martin",
-      "from_team_id": 531,
-      "to_team_id": 147,
-      "from": "AAA Scranton/Wilkes-Barre Highlanders",
-      "to": "New York Yankees",
-      "description": "New York Yankees selected the contract of RF Garrett Martin from Scranton/Wilkes-Barre Highlanders."
-    },
-    {
       "id": 950366,
       "date": "2026-11-17",
       "type_code": "CLW",
@@ -405,17 +405,17 @@
       "description": "New York Yankees selected the contract of RHP Carlos Lagrange from Scranton/Wilkes-Barre Highlanders."
     },
     {
-      "id": 950660,
-      "date": "2026-11-13",
-      "type_code": "SFA",
-      "type_desc": "Signed as Free Agent",
-      "player_id": 691369,
-      "player": "Allan Castro",
-      "from_team_id": null,
+      "id": 950411,
+      "date": "2026-11-17",
+      "type_code": "SE",
+      "type_desc": "Selected",
+      "player_id": 682003,
+      "player": "Garrett Martin",
+      "from_team_id": 531,
       "to_team_id": 147,
-      "from": null,
+      "from": "AAA Scranton/Wilkes-Barre Highlanders",
       "to": "New York Yankees",
-      "description": "New York Yankees signed free agent OF Allan Castro to a minor league contract."
+      "description": "New York Yankees selected the contract of RF Garrett Martin from Scranton/Wilkes-Barre Highlanders."
     }
   ]
 }
