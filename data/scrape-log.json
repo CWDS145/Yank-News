@@ -2,14 +2,6 @@
   "entries": [
     {
       "timestamp": "2026-12-10T18:57:26Z",
-      "source": "MLB StatsAPI: roster fullSeason",
-      "url": "https://statsapi.mlb.com/api/v1/teams/147/roster?rosterType=fullSeason&season=2026",
-      "status": 200,
-      "items": 49,
-      "note": "ok"
-    },
-    {
-      "timestamp": "2026-12-10T18:57:26Z",
       "source": "MLB StatsAPI: schedule",
       "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=147&startDate=2026-12-03&endDate=2026-12-17",
       "status": 200,
@@ -3999,6 +3991,14 @@
       "status": 200,
       "items": 72,
       "note": "ok=72/72"
+    },
+    {
+      "timestamp": "2026-12-16T19:45:11Z",
+      "source": "FanGraphs",
+      "url": "https://www.fangraphs.com/roster-resource/depth-charts/yankees",
+      "status": 200,
+      "items": 24,
+      "note": "ok"
     }
   ]
 }
