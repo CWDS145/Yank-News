@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-15T08:05:18Z",
+  "updated": "2026-12-16T03:48:18Z",
   "season": 2026,
   "window_days": 10,
-  "window_start": "2026-12-05",
-  "window_end": "2026-12-15",
+  "window_start": "2026-12-06",
+  "window_end": "2026-12-16",
   "hitters": [
     {
       "id": 592450,
@@ -297,28 +297,6 @@
       "last_10_levels": []
     },
     {
-      "id": 803131,
-      "name": "Camden Troyer",
-      "position": "OF",
-      "level": "High-A",
-      "level_since": null,
-      "prior_level": null,
-      "prior_level_since": null,
-      "season": {
-        "ab": 331,
-        "k": 82,
-        "avg": ".227",
-        "ops": ".667",
-        "avg_num": 0.22658610271903323,
-        "ops_num": 0.6673505985750521
-      },
-      "last_10": null,
-      "season_levels": [
-        "High-A"
-      ],
-      "last_10_levels": []
-    },
-    {
       "id": 815089,
       "name": "Coby Morales",
       "position": "IF",
@@ -476,6 +454,28 @@
       "last_10": null,
       "season_levels": [
         "Low-A"
+      ],
+      "last_10_levels": []
+    },
+    {
+      "id": 682679,
+      "name": "Dayan Frias",
+      "position": "3B",
+      "level": "AAA",
+      "level_since": "2026-12-14",
+      "prior_level": null,
+      "prior_level_since": null,
+      "season": {
+        "ab": 304,
+        "k": 80,
+        "avg": ".207",
+        "ops": ".629",
+        "avg_num": 0.20723684210526316,
+        "ops_num": 0.6291309669522644
+      },
+      "last_10": null,
+      "season_levels": [
+        "AAA"
       ],
       "last_10_levels": []
     },
@@ -1065,6 +1065,30 @@
       "last_10_levels": []
     },
     {
+      "id": 691411,
+      "name": "Luis Durango",
+      "position": "LF",
+      "level": "AA",
+      "level_since": "2026-12-10",
+      "prior_level": "High-A",
+      "prior_level_since": "2026-06-04",
+      "season": {
+        "ab": 259,
+        "k": 35,
+        "avg": ".320",
+        "ops": ".763",
+        "avg_num": 0.3204633204633205,
+        "ops_num": 0.7628609494806677
+      },
+      "last_10": null,
+      "season_levels": [
+        "AA",
+        "High-A",
+        "Low-A"
+      ],
+      "last_10_levels": []
+    },
+    {
       "id": 806884,
       "name": "Luis Escudero",
       "position": "2B",
@@ -1266,6 +1290,28 @@
       "last_10_levels": []
     },
     {
+      "id": 670232,
+      "name": "Ramón Rodríguez",
+      "position": "C",
+      "level": "AAA",
+      "level_since": "2026-12-10",
+      "prior_level": null,
+      "prior_level_since": null,
+      "season": {
+        "ab": 195,
+        "k": 33,
+        "avg": ".236",
+        "ops": ".612",
+        "avg_num": 0.2358974358974359,
+        "ops_num": 0.6118859333812605
+      },
+      "last_10": null,
+      "season_levels": [
+        "AAA"
+      ],
+      "last_10_levels": []
+    },
+    {
       "id": 825925,
       "name": "Richie Bonomolo Jr.",
       "position": "RF",
@@ -1320,6 +1366,28 @@
       "season_levels": [
         "AA",
         "High-A"
+      ],
+      "last_10_levels": []
+    },
+    {
+      "id": 691385,
+      "name": "Ronald Rosario",
+      "position": "C",
+      "level": "AA",
+      "level_since": "2026-12-10",
+      "prior_level": null,
+      "prior_level_since": null,
+      "season": {
+        "ab": 288,
+        "k": 69,
+        "avg": ".267",
+        "ops": ".819",
+        "avg_num": 0.2673611111111111,
+        "ops_num": 0.8192114838480653
+      },
+      "last_10": null,
+      "season_levels": [
+        "AA"
       ],
       "last_10_levels": []
     },

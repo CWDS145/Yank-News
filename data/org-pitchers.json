@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T08:10:55Z",
+  "updated": "2026-12-16T03:54:04Z",
   "season": 2026,
   "pitchers": [
     {
@@ -1107,6 +1107,44 @@
       ]
     },
     {
+      "id": 669212,
+      "name": "Eli Morgan",
+      "position": "P",
+      "level": "AAA",
+      "level_since": "2026-12-12",
+      "prior_level": "MLB",
+      "prior_level_since": "2026-08-21",
+      "season": {
+        "w": 4,
+        "l": 2,
+        "g": 47,
+        "gs": 0,
+        "cg": 0,
+        "sho": 0,
+        "sv": 4,
+        "svo": 5,
+        "ip": "56.0",
+        "ip_outs": 168,
+        "h": 53,
+        "r": 21,
+        "er": 20,
+        "hr": 7,
+        "hb": 3,
+        "bb": 31,
+        "so": 62,
+        "era": "3.21",
+        "era_num": 3.2142857142857144,
+        "whip": "1.50",
+        "whip_num": 1.5,
+        "avg": ".250",
+        "avg_num": 0.25
+      },
+      "season_levels": [
+        "MLB",
+        "AAA"
+      ]
+    },
+    {
       "id": 695684,
       "name": "Elmer Rodríguez",
       "position": "P",
@@ -1180,6 +1218,43 @@
       "season_levels": [
         "AAA",
         "AA"
+      ]
+    },
+    {
+      "id": 683157,
+      "name": "Evan Fitterer",
+      "position": "P",
+      "level": "AAA",
+      "level_since": "2026-12-13",
+      "prior_level": null,
+      "prior_level_since": null,
+      "season": {
+        "w": 4,
+        "l": 8,
+        "g": 28,
+        "gs": 20,
+        "cg": 0,
+        "sho": 0,
+        "sv": 1,
+        "svo": 1,
+        "ip": "95.1",
+        "ip_outs": 286,
+        "h": 90,
+        "r": 51,
+        "er": 43,
+        "hr": 4,
+        "hb": 7,
+        "bb": 57,
+        "so": 64,
+        "era": "4.06",
+        "era_num": 4.059440559440559,
+        "whip": "1.54",
+        "whip_num": 1.5419580419580419,
+        "avg": ".247",
+        "avg_num": 0.2465753424657534
+      },
+      "season_levels": [
+        "AAA"
       ]
     },
     {
