@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T23:58:59Z",
+  "updated": "2026-12-18T05:23:21Z",
   "items": [
     {
       "id": 952789,
@@ -429,71 +429,6 @@
       "from": null,
       "to": "New York Yankees",
       "description": "RHP Fernando Cruz elected free agency."
-    },
-    {
-      "id": 950408,
-      "date": "2026-11-17",
-      "type_code": "SFA",
-      "type_desc": "Signed as Free Agent",
-      "player_id": 670280,
-      "player": "David Bednar",
-      "from_team_id": null,
-      "to_team_id": 147,
-      "from": null,
-      "to": "New York Yankees",
-      "description": "New York Yankees signed free agent RHP David Bednar."
-    },
-    {
-      "id": 950366,
-      "date": "2026-11-17",
-      "type_code": "CLW",
-      "type_desc": "Claimed Off Waivers",
-      "player_id": 694633,
-      "player": "Chase Hampton",
-      "from_team_id": 110,
-      "to_team_id": 147,
-      "from": "Baltimore Orioles",
-      "to": "New York Yankees",
-      "description": "New York Yankees claimed RHP Chase Hampton off waivers from Baltimore Orioles."
-    },
-    {
-      "id": 950410,
-      "date": "2026-11-17",
-      "type_code": "SE",
-      "type_desc": "Selected",
-      "player_id": 801739,
-      "player": "Carlos Lagrange",
-      "from_team_id": 531,
-      "to_team_id": 147,
-      "from": "AAA Scranton/Wilkes-Barre Highlanders",
-      "to": "New York Yankees",
-      "description": "New York Yankees selected the contract of RHP Carlos Lagrange from Scranton/Wilkes-Barre Highlanders."
-    },
-    {
-      "id": 950409,
-      "date": "2026-11-17",
-      "type_code": "SE",
-      "type_desc": "Selected",
-      "player_id": 694805,
-      "player": "Kyle Carr",
-      "from_team_id": 531,
-      "to_team_id": 147,
-      "from": "AAA Scranton/Wilkes-Barre Highlanders",
-      "to": "New York Yankees",
-      "description": "New York Yankees selected the contract of LHP Kyle Carr from Scranton/Wilkes-Barre Highlanders."
-    },
-    {
-      "id": 950411,
-      "date": "2026-11-17",
-      "type_code": "SE",
-      "type_desc": "Selected",
-      "player_id": 682003,
-      "player": "Garrett Martin",
-      "from_team_id": 531,
-      "to_team_id": 147,
-      "from": "AAA Scranton/Wilkes-Barre Highlanders",
-      "to": "New York Yankees",
-      "description": "New York Yankees selected the contract of RF Garrett Martin from Scranton/Wilkes-Barre Highlanders."
     }
   ]
 }
