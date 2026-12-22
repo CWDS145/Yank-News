@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T15:38:05Z",
+  "updated": "2026-12-22T21:15:44Z",
   "count": 43,
   "items": [
     {
@@ -94,9 +94,9 @@
     },
     {
       "date": "2026-11-17",
-      "type": "",
-      "player": "David Bednar",
-      "description": "Accepted Qualifying Offer - Added to Roster"
+      "type": "purchased",
+      "player": "Carlos Lagrange",
+      "description": "Purchased From Minors"
     },
     {
       "date": "2026-11-17",
@@ -107,19 +107,19 @@
     {
       "date": "2026-11-17",
       "type": "purchased",
-      "player": "Carlos Lagrange",
+      "player": "Garrett Martin",
       "description": "Purchased From Minors"
+    },
+    {
+      "date": "2026-11-17",
+      "type": "",
+      "player": "David Bednar",
+      "description": "Accepted Qualifying Offer - Added to Roster"
     },
     {
       "date": "2026-11-17",
       "type": "purchased",
       "player": "Kyle Carr",
-      "description": "Purchased From Minors"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "purchased",
-      "player": "Garrett Martin",
       "description": "Purchased From Minors"
     },
     {
