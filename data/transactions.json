@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T18:42:25Z",
+  "updated": "2026-12-22T01:13:08Z",
   "count": 43,
   "items": [
     {
@@ -22,6 +22,12 @@
     },
     {
       "date": "2026-12-01",
+      "type": "signed",
+      "player": "Luis Arraez",
+      "description": "Signed as Free Agent  ( 2027-2029)(three-year contract)"
+    },
+    {
+      "date": "2026-12-01",
       "type": "designated",
       "player": "Bradley Hanner",
       "description": "Designated for Assignment"
@@ -31,12 +37,6 @@
       "type": "signed",
       "player": "Victor Robles",
       "description": "Signed to a Minor League Contract"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "signed",
-      "player": "Luis Arraez",
-      "description": "Signed as Free Agent  ( 2027-2029)(three-year contract)"
     },
     {
       "date": "2026-11-30",
@@ -95,13 +95,19 @@
     {
       "date": "2026-11-17",
       "type": "",
+      "player": "David Bednar",
+      "description": "Accepted Qualifying Offer - Added to Roster"
+    },
+    {
+      "date": "2026-11-17",
+      "type": "",
       "player": "Chase Hampton",
       "description": "Acquired Off Waivers From Baltimore"
     },
     {
       "date": "2026-11-17",
       "type": "purchased",
-      "player": "Garrett Martin",
+      "player": "Carlos Lagrange",
       "description": "Purchased From Minors"
     },
     {
@@ -113,37 +119,13 @@
     {
       "date": "2026-11-17",
       "type": "purchased",
-      "player": "Carlos Lagrange",
+      "player": "Garrett Martin",
       "description": "Purchased From Minors"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "",
-      "player": "David Bednar",
-      "description": "Accepted Qualifying Offer - Added to Roster"
     },
     {
       "date": "2026-11-04",
       "type": "",
       "player": "Yanquiel Fernandez",
-      "description": "Declared Free Agency"
-    },
-    {
-      "date": "2026-11-02",
-      "type": "",
-      "player": "Kervin Castro",
-      "description": "Removed From 60-Day IL (Right elbow neuritis)"
-    },
-    {
-      "date": "2026-11-02",
-      "type": "",
-      "player": "Adam Kloffenstein",
-      "description": "Declared Free Agency"
-    },
-    {
-      "date": "2026-11-02",
-      "type": "",
-      "player": "Justin Topa",
       "description": "Declared Free Agency"
     },
     {
@@ -155,19 +137,31 @@
     {
       "date": "2026-11-02",
       "type": "",
+      "player": "Fernando Cruz",
+      "description": "Removed From 60-Day IL (Right elbow discomfort)"
+    },
+    {
+      "date": "2026-11-02",
+      "type": "",
+      "player": "Adam Kloffenstein",
+      "description": "Declared Free Agency"
+    },
+    {
+      "date": "2026-11-02",
+      "type": "",
       "player": "David Bednar",
       "description": "Tendered Qualifying Offer (accepted)"
     },
     {
       "date": "2026-11-02",
       "type": "",
-      "player": "Jarred Kelenic",
+      "player": "Justin Topa",
       "description": "Declared Free Agency"
     },
     {
       "date": "2026-11-02",
       "type": "",
-      "player": "Kenedy Corona",
+      "player": "Jarred Kelenic",
       "description": "Declared Free Agency"
     },
     {
@@ -179,14 +173,8 @@
     {
       "date": "2026-11-02",
       "type": "",
-      "player": "Elijah Morgan",
+      "player": "Kenedy Corona",
       "description": "Declared Free Agency"
-    },
-    {
-      "date": "2026-11-02",
-      "type": "",
-      "player": "Fernando Cruz",
-      "description": "Removed From 60-Day IL (Right elbow discomfort)"
     },
     {
       "date": "2026-11-02",
@@ -195,9 +183,51 @@
       "description": "Purchased From Minors"
     },
     {
+      "date": "2026-11-02",
+      "type": "",
+      "player": "Elijah Morgan",
+      "description": "Declared Free Agency"
+    },
+    {
+      "date": "2026-11-02",
+      "type": "",
+      "player": "Kervin Castro",
+      "description": "Removed From 60-Day IL (Right elbow neuritis)"
+    },
+    {
+      "date": "2026-10-29",
+      "type": "",
+      "player": "David Bednar",
+      "description": "Declared Free Agency"
+    },
+    {
+      "date": "2026-10-29",
+      "type": "",
+      "player": "Michael Fulmer",
+      "description": "Declared Free Agency"
+    },
+    {
+      "date": "2026-10-29",
+      "type": "",
+      "player": "Mitch Garver",
+      "description": "Retired"
+    },
+    {
+      "date": "2026-10-29",
+      "type": "",
+      "player": "Amed Rosario",
+      "description": "Declared Free Agency"
+    },
+    {
       "date": "2026-10-29",
       "type": "",
       "player": "John Schreiber",
+      "description": "Declared Free Agency"
+    },
+    {
+      "date": "2026-10-29",
+      "type": "",
+      "player": "Ryan Yarbrough",
       "description": "Declared Free Agency"
     },
     {
@@ -209,19 +239,7 @@
     {
       "date": "2026-10-29",
       "type": "",
-      "player": "Amed Rosario",
-      "description": "Declared Free Agency"
-    },
-    {
-      "date": "2026-10-29",
-      "type": "",
       "player": "Paul Blackburn",
-      "description": "Declared Free Agency"
-    },
-    {
-      "date": "2026-10-29",
-      "type": "",
-      "player": "Michael Fulmer",
       "description": "Declared Free Agency"
     },
     {
@@ -240,24 +258,6 @@
       "date": "2026-10-29",
       "type": "",
       "player": "Trent Grisham",
-      "description": "Declared Free Agency"
-    },
-    {
-      "date": "2026-10-29",
-      "type": "",
-      "player": "Mitch Garver",
-      "description": "Retired"
-    },
-    {
-      "date": "2026-10-29",
-      "type": "",
-      "player": "Ryan Yarbrough",
-      "description": "Declared Free Agency"
-    },
-    {
-      "date": "2026-10-29",
-      "type": "",
-      "player": "David Bednar",
       "description": "Declared Free Agency"
     }
   ]
