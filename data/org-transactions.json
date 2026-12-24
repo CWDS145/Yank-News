@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T21:23:14Z",
+  "updated": "2026-12-24T02:00:04Z",
   "items": [
     {
       "id": 952789,
@@ -390,32 +390,6 @@
       "from": null,
       "to": "New York Yankees",
       "description": "New York Yankees signed free agent LHP Tim Hill."
-    },
-    {
-      "id": 951114,
-      "date": "2026-11-23",
-      "type_code": "SFA",
-      "type_desc": "Signed as Free Agent",
-      "player_id": 845257,
-      "player": "Yonerson Garcia",
-      "from_team_id": null,
-      "to_team_id": 147,
-      "from": null,
-      "to": "New York Yankees",
-      "description": "New York Yankees signed free agent LHP Yonerson Garcia to a minor league contract."
-    },
-    {
-      "id": 951120,
-      "date": "2026-11-23",
-      "type_code": "SFA",
-      "type_desc": "Signed as Free Agent",
-      "player_id": 845261,
-      "player": "Diego Rincones",
-      "from_team_id": null,
-      "to_team_id": 147,
-      "from": null,
-      "to": "New York Yankees",
-      "description": "New York Yankees signed free agent LHP Diego Rincones to a minor league contract."
     }
   ]
 }
