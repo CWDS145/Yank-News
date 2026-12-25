@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T21:06:35Z",
+  "updated": "2026-12-25T01:35:33Z",
   "count": 43,
   "items": [
     {
@@ -22,12 +22,6 @@
     },
     {
       "date": "2026-12-01",
-      "type": "designated",
-      "player": "Bradley Hanner",
-      "description": "Designated for Assignment"
-    },
-    {
-      "date": "2026-12-01",
       "type": "signed",
       "player": "Luis Arraez",
       "description": "Signed as Free Agent  ( 2027-2029)(three-year contract)"
@@ -37,6 +31,18 @@
       "type": "signed",
       "player": "Victor Robles",
       "description": "Signed to a Minor League Contract"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "designated",
+      "player": "Bradley Hanner",
+      "description": "Designated for Assignment"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "outrighted",
+      "player": "Chase Hampton",
+      "description": "Outrighted to Minors"
     },
     {
       "date": "2026-11-30",
@@ -63,10 +69,10 @@
       "description": "Acquired Off Waivers From Washington"
     },
     {
-      "date": "2026-11-30",
-      "type": "outrighted",
-      "player": "Chase Hampton",
-      "description": "Outrighted to Minors"
+      "date": "2026-11-24",
+      "type": "signed",
+      "player": "Tim Hill",
+      "description": "Signed as Free Agent  ( 2027; Opt 2028)(one-year contract)"
     },
     {
       "date": "2026-11-24",
@@ -75,21 +81,15 @@
       "description": "Signed as Free Agent  ( 2027; Opt 2028)(one-year contract)"
     },
     {
-      "date": "2026-11-24",
-      "type": "signed",
-      "player": "Tim Hill",
-      "description": "Signed as Free Agent  ( 2027; Opt 2028)(one-year contract)"
-    },
-    {
       "date": "2026-11-20",
       "type": "",
-      "player": "Luis Gil",
+      "player": "Fernando Cruz",
       "description": "Not Offered Contract and Became Free Agent (non-tendered)"
     },
     {
       "date": "2026-11-20",
       "type": "",
-      "player": "Fernando Cruz",
+      "player": "Luis Gil",
       "description": "Not Offered Contract and Became Free Agent (non-tendered)"
     },
     {
@@ -131,12 +131,6 @@
     {
       "date": "2026-11-02",
       "type": "",
-      "player": "Adam Kloffenstein",
-      "description": "Declared Free Agency"
-    },
-    {
-      "date": "2026-11-02",
-      "type": "",
       "player": "Fernando Cruz",
       "description": "Removed From 60-Day IL (Right elbow discomfort)"
     },
@@ -155,7 +149,7 @@
     {
       "date": "2026-11-02",
       "type": "",
-      "player": "Kenedy Corona",
+      "player": "Adam Kloffenstein",
       "description": "Declared Free Agency"
     },
     {
@@ -166,15 +160,21 @@
     },
     {
       "date": "2026-11-02",
-      "type": "",
-      "player": "Kervin Castro",
-      "description": "Removed From 60-Day IL (Right elbow neuritis)"
-    },
-    {
-      "date": "2026-11-02",
       "type": "purchased",
       "player": "Marco Luciano",
       "description": "Purchased From Minors"
+    },
+    {
+      "date": "2026-11-02",
+      "type": "",
+      "player": "Kenedy Corona",
+      "description": "Declared Free Agency"
+    },
+    {
+      "date": "2026-11-02",
+      "type": "",
+      "player": "Kervin Castro",
+      "description": "Removed From 60-Day IL (Right elbow neuritis)"
     },
     {
       "date": "2026-11-02",
@@ -197,12 +197,6 @@
     {
       "date": "2026-10-29",
       "type": "",
-      "player": "John Schreiber",
-      "description": "Declared Free Agency"
-    },
-    {
-      "date": "2026-10-29",
-      "type": "",
       "player": "Michael Fulmer",
       "description": "Declared Free Agency"
     },
@@ -210,6 +204,12 @@
       "date": "2026-10-29",
       "type": "",
       "player": "Paul Goldschmidt",
+      "description": "Declared Free Agency"
+    },
+    {
+      "date": "2026-10-29",
+      "type": "",
+      "player": "John Schreiber",
       "description": "Declared Free Agency"
     },
     {
@@ -251,13 +251,13 @@
     {
       "date": "2026-10-29",
       "type": "",
-      "player": "Paul Blackburn",
+      "player": "Tim Hill",
       "description": "Declared Free Agency"
     },
     {
       "date": "2026-10-29",
       "type": "",
-      "player": "Tim Hill",
+      "player": "Paul Blackburn",
       "description": "Declared Free Agency"
     }
   ]
