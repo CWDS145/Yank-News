@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T23:12:58Z",
+  "updated": "2026-12-27T09:40:07Z",
   "season": 2026,
   "pitchers": [
     {
@@ -2741,6 +2741,45 @@
       "season_levels": [
         "AA",
         "High-A"
+      ]
+    },
+    {
+      "id": 669740,
+      "name": "Travis MacGregor",
+      "position": "P",
+      "level": "AA",
+      "level_since": "2026-12-17",
+      "prior_level": "AAA",
+      "prior_level_since": "2026-08-13",
+      "season": {
+        "w": 0,
+        "l": 0,
+        "g": 14,
+        "gs": 2,
+        "cg": 0,
+        "sho": 0,
+        "sv": 1,
+        "svo": 1,
+        "ip": "21.0",
+        "ip_outs": 63,
+        "h": 12,
+        "r": 5,
+        "er": 2,
+        "hr": 0,
+        "hb": 2,
+        "bb": 8,
+        "so": 21,
+        "era": "0.86",
+        "era_num": 0.8571428571428571,
+        "whip": "0.95",
+        "whip_num": 0.9523809523809523,
+        "avg": ".160",
+        "avg_num": 0.16
+      },
+      "season_levels": [
+        "AAA",
+        "High-A",
+        "Low-A"
       ]
     },
     {

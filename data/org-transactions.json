@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-26T23:07:03Z",
+  "updated": "2026-12-27T09:33:08Z",
   "items": [
+    {
+      "id": 953298,
+      "date": "2026-12-17",
+      "type_code": "SFA",
+      "type_desc": "Signed as Free Agent",
+      "player_id": 669740,
+      "player": "Travis MacGregor",
+      "from_team_id": null,
+      "to_team_id": 147,
+      "from": null,
+      "to": "New York Yankees",
+      "description": "New York Yankees signed free agent RHP Travis MacGregor to a minor league contract."
+    },
     {
       "id": 952789,
       "date": "2026-12-14",
@@ -32,12 +45,12 @@
       "date": "2026-12-13",
       "type_code": "TR",
       "type_desc": "Trade",
-      "player_id": 821620,
-      "player": "Evan Estevez",
-      "from_team_id": 137,
-      "to_team_id": 147,
-      "from": "San Francisco Giants",
-      "to": "New York Yankees",
+      "player_id": null,
+      "player": null,
+      "from_team_id": 147,
+      "to_team_id": 137,
+      "from": "New York Yankees",
+      "to": "San Francisco Giants",
       "description": "San Francisco Giants traded RF Evan Estevez and RHP Jose Trevizo to New York Yankees for cash."
     },
     {
@@ -106,6 +119,32 @@
       "description": "New York Yankees signed free agent RHP Taylor Rashi to a minor league contract."
     },
     {
+      "id": 952334,
+      "date": "2026-12-09",
+      "type_code": "R5M",
+      "type_desc": "Rule 5 Draft Minors",
+      "player_id": 806672,
+      "player": "Alix Hernandez",
+      "from_team_id": 137,
+      "to_team_id": 147,
+      "from": "San Francisco Giants",
+      "to": "New York Yankees",
+      "description": "New York Yankees purchased contract of RHP Alix Hernandez  in the Rule 5 Draft, AAA Phase."
+    },
+    {
+      "id": 952326,
+      "date": "2026-12-09",
+      "type_code": "R5M",
+      "type_desc": "Rule 5 Draft Minors",
+      "player_id": 702130,
+      "player": "Danny Watson",
+      "from_team_id": 147,
+      "to_team_id": 143,
+      "from": "New York Yankees",
+      "to": "Philadelphia Phillies",
+      "description": "Philadelphia Phillies purchased contract of RHP Danny Watson  in the Rule 5 Draft, AAA Phase."
+    },
+    {
       "id": 952280,
       "date": "2026-12-09",
       "type_code": "R5M",
@@ -145,32 +184,6 @@
       "description": "Colorado Rockies purchased contract of RHP Zach Messinger  in the Rule 5 Draft, AAA Phase."
     },
     {
-      "id": 952316,
-      "date": "2026-12-09",
-      "type_code": "R5M",
-      "type_desc": "Rule 5 Draft Minors",
-      "player_id": 687280,
-      "player": "Geoffrey Gilbert",
-      "from_team_id": 147,
-      "to_team_id": 114,
-      "from": "New York Yankees",
-      "to": "Cleveland Guardians",
-      "description": "Cleveland Guardians purchased contract of LHP Geoffrey Gilbert  in the Rule 5 Draft, AAA Phase."
-    },
-    {
-      "id": 952334,
-      "date": "2026-12-09",
-      "type_code": "R5M",
-      "type_desc": "Rule 5 Draft Minors",
-      "player_id": 806672,
-      "player": "Alix Hernandez",
-      "from_team_id": 137,
-      "to_team_id": 147,
-      "from": "San Francisco Giants",
-      "to": "New York Yankees",
-      "description": "New York Yankees purchased contract of RHP Alix Hernandez  in the Rule 5 Draft, AAA Phase."
-    },
-    {
       "id": 952282,
       "date": "2026-12-09",
       "type_code": "R5M",
@@ -184,30 +197,17 @@
       "description": "Minnesota Twins purchased contract of RHP Trent Sellers  in the Rule 5 Draft, AAA Phase."
     },
     {
-      "id": 952326,
+      "id": 952316,
       "date": "2026-12-09",
       "type_code": "R5M",
       "type_desc": "Rule 5 Draft Minors",
-      "player_id": 702130,
-      "player": "Danny Watson",
+      "player_id": 687280,
+      "player": "Geoffrey Gilbert",
       "from_team_id": 147,
-      "to_team_id": 143,
+      "to_team_id": 114,
       "from": "New York Yankees",
-      "to": "Philadelphia Phillies",
-      "description": "Philadelphia Phillies purchased contract of RHP Danny Watson  in the Rule 5 Draft, AAA Phase."
-    },
-    {
-      "id": 951781,
-      "date": "2026-12-01",
-      "type_code": "SFA",
-      "type_desc": "Signed as Free Agent",
-      "player_id": 645302,
-      "player": "Victor Robles",
-      "from_team_id": null,
-      "to_team_id": 147,
-      "from": null,
-      "to": "New York Yankees",
-      "description": "New York Yankees signed free agent OF Victor Robles to a minor league contract."
+      "to": "Cleveland Guardians",
+      "description": "Cleveland Guardians purchased contract of LHP Geoffrey Gilbert  in the Rule 5 Draft, AAA Phase."
     },
     {
       "id": 951563,
@@ -234,6 +234,19 @@
       "from": null,
       "to": "New York Yankees",
       "description": "New York Yankees signed free agent RHP Paul Blackburn."
+    },
+    {
+      "id": 951781,
+      "date": "2026-12-01",
+      "type_code": "SFA",
+      "type_desc": "Signed as Free Agent",
+      "player_id": 645302,
+      "player": "Victor Robles",
+      "from_team_id": null,
+      "to_team_id": 147,
+      "from": null,
+      "to": "New York Yankees",
+      "description": "New York Yankees signed free agent OF Victor Robles to a minor league contract."
     },
     {
       "id": 951638,
@@ -266,26 +279,13 @@
       "date": "2026-11-30",
       "type_code": "TR",
       "type_desc": "Trade",
-      "player_id": 676609,
-      "player": "José Caballero",
-      "from_team_id": 147,
-      "to_team_id": 136,
-      "from": "New York Yankees",
-      "to": "Seattle Mariners",
+      "player_id": 621074,
+      "player": "Michael Rucker",
+      "from_team_id": 136,
+      "to_team_id": 147,
+      "from": "Seattle Mariners",
+      "to": "New York Yankees",
       "description": "New York Yankees traded SS José Caballero to Seattle Mariners for RHP Michael Rucker and RHP Nathan Taylor."
-    },
-    {
-      "id": 951436,
-      "date": "2026-11-30",
-      "type_code": "OUT",
-      "type_desc": "Outrighted",
-      "player_id": 694633,
-      "player": "Chase Hampton",
-      "from_team_id": 147,
-      "to_team_id": 531,
-      "from": "New York Yankees",
-      "to": "AAA Scranton/Wilkes-Barre Highlanders",
-      "description": "New York Yankees sent RHP Chase Hampton outright to Scranton/Wilkes-Barre Highlanders."
     },
     {
       "id": 951437,
@@ -299,6 +299,19 @@
       "from": "Washington Nationals",
       "to": "New York Yankees",
       "description": "New York Yankees claimed LHP Philip Abner off waivers from Washington Nationals."
+    },
+    {
+      "id": 951436,
+      "date": "2026-11-30",
+      "type_code": "OUT",
+      "type_desc": "Outrighted",
+      "player_id": 694633,
+      "player": "Chase Hampton",
+      "from_team_id": 147,
+      "to_team_id": 531,
+      "from": "New York Yankees",
+      "to": "AAA Scranton/Wilkes-Barre Highlanders",
+      "description": "New York Yankees sent RHP Chase Hampton outright to Scranton/Wilkes-Barre Highlanders."
     }
   ]
 }
