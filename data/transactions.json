@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T21:36:28Z",
+  "updated": "2026-12-31T02:16:45Z",
   "count": 33,
   "items": [
     {
@@ -28,12 +28,6 @@
     },
     {
       "date": "2026-12-01",
-      "type": "signed",
-      "player": "Victor Robles",
-      "description": "Signed to a Minor League Contract"
-    },
-    {
-      "date": "2026-12-01",
       "type": "designated",
       "player": "Bradley Hanner",
       "description": "Designated for Assignment"
@@ -45,16 +39,16 @@
       "description": "Signed as Free Agent  ( 2027-2029)(three-year contract)"
     },
     {
-      "date": "2026-11-30",
-      "type": "",
-      "player": "Philip Abner",
-      "description": "Acquired Off Waivers From Washington"
+      "date": "2026-12-01",
+      "type": "signed",
+      "player": "Victor Robles",
+      "description": "Signed to a Minor League Contract"
     },
     {
       "date": "2026-11-30",
       "type": "signed",
-      "player": "Jonathan Loaisiga",
-      "description": "Signed as Free Agent  ( 2027-2028; Opt 2029)(two-year contract)"
+      "player": "Paul Blackburn",
+      "description": "Signed as Free Agent  ( 2027-2028)(two-year contract)"
     },
     {
       "date": "2026-11-30",
@@ -64,26 +58,32 @@
     },
     {
       "date": "2026-11-30",
+      "type": "signed",
+      "player": "Jonathan Loaisiga",
+      "description": "Signed as Free Agent  ( 2027-2028; Opt 2029)(two-year contract)"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "",
+      "player": "Philip Abner",
+      "description": "Acquired Off Waivers From Washington"
+    },
+    {
+      "date": "2026-11-30",
       "type": "traded",
       "player": "Michael Rucker",
       "description": "Traded From Seattle (for SS Jose Caballero, three-player deal)"
     },
     {
-      "date": "2026-11-30",
-      "type": "signed",
-      "player": "Paul Blackburn",
-      "description": "Signed as Free Agent  ( 2027-2028)(two-year contract)"
-    },
-    {
       "date": "2026-11-24",
       "type": "signed",
-      "player": "Tim Hill",
+      "player": "Brent Suter",
       "description": "Signed as Free Agent  ( 2027; Opt 2028)(one-year contract)"
     },
     {
       "date": "2026-11-24",
       "type": "signed",
-      "player": "Brent Suter",
+      "player": "Tim Hill",
       "description": "Signed as Free Agent  ( 2027; Opt 2028)(one-year contract)"
     },
     {
@@ -101,24 +101,6 @@
     {
       "date": "2026-11-17",
       "type": "",
-      "player": "Chase Hampton",
-      "description": "Acquired Off Waivers From Baltimore"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "purchased",
-      "player": "Kyle Carr",
-      "description": "Purchased From Minors"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "purchased",
-      "player": "Garrett Martin",
-      "description": "Purchased From Minors"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "",
       "player": "David Bednar",
       "description": "Accepted Qualifying Offer - Added to Roster"
     },
@@ -129,6 +111,24 @@
       "description": "Purchased From Minors"
     },
     {
+      "date": "2026-11-17",
+      "type": "purchased",
+      "player": "Garrett Martin",
+      "description": "Purchased From Minors"
+    },
+    {
+      "date": "2026-11-17",
+      "type": "purchased",
+      "player": "Kyle Carr",
+      "description": "Purchased From Minors"
+    },
+    {
+      "date": "2026-11-17",
+      "type": "",
+      "player": "Chase Hampton",
+      "description": "Acquired Off Waivers From Baltimore"
+    },
+    {
       "date": "2026-11-04",
       "type": "",
       "player": "Yanquiel Fernandez",
@@ -137,20 +137,8 @@
     {
       "date": "2026-11-02",
       "type": "",
-      "player": "David Bednar",
-      "description": "Tendered Qualifying Offer (accepted)"
-    },
-    {
-      "date": "2026-11-02",
-      "type": "",
-      "player": "Kenedy Corona",
-      "description": "Declared Free Agency"
-    },
-    {
-      "date": "2026-11-02",
-      "type": "purchased",
-      "player": "Marco Luciano",
-      "description": "Purchased From Minors"
+      "player": "Fernando Cruz",
+      "description": "Removed From 60-Day IL (Right elbow discomfort)"
     },
     {
       "date": "2026-11-02",
@@ -161,8 +149,32 @@
     {
       "date": "2026-11-02",
       "type": "",
+      "player": "Duke Ellis",
+      "description": "Declared Free Agency"
+    },
+    {
+      "date": "2026-11-02",
+      "type": "",
+      "player": "Jarred Kelenic",
+      "description": "Declared Free Agency"
+    },
+    {
+      "date": "2026-11-02",
+      "type": "",
+      "player": "Kenedy Corona",
+      "description": "Declared Free Agency"
+    },
+    {
+      "date": "2026-11-02",
+      "type": "",
       "player": "Justin Topa",
       "description": "Declared Free Agency"
+    },
+    {
+      "date": "2026-11-02",
+      "type": "purchased",
+      "player": "Marco Luciano",
+      "description": "Purchased From Minors"
     },
     {
       "date": "2026-11-02",
@@ -179,26 +191,14 @@
     {
       "date": "2026-11-02",
       "type": "",
-      "player": "Duke Ellis",
-      "description": "Declared Free Agency"
-    },
-    {
-      "date": "2026-11-02",
-      "type": "",
-      "player": "Fernando Cruz",
-      "description": "Removed From 60-Day IL (Right elbow discomfort)"
-    },
-    {
-      "date": "2026-11-02",
-      "type": "",
       "player": "Elijah Morgan",
       "description": "Declared Free Agency"
     },
     {
       "date": "2026-11-02",
       "type": "",
-      "player": "Jarred Kelenic",
-      "description": "Declared Free Agency"
+      "player": "David Bednar",
+      "description": "Tendered Qualifying Offer (accepted)"
     }
   ]
 }
