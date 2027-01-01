@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T23:15:30Z",
+  "updated": "2027-01-01T03:55:56Z",
   "count": 33,
   "items": [
     {
@@ -52,12 +52,6 @@
     },
     {
       "date": "2026-11-30",
-      "type": "outrighted",
-      "player": "Chase Hampton",
-      "description": "Outrighted to Minors"
-    },
-    {
-      "date": "2026-11-30",
       "type": "signed",
       "player": "Jonathan Loaisiga",
       "description": "Signed as Free Agent  ( 2027-2028; Opt 2029)(two-year contract)"
@@ -75,6 +69,12 @@
       "description": "Traded From Seattle (for SS Jose Caballero, three-player deal)"
     },
     {
+      "date": "2026-11-30",
+      "type": "outrighted",
+      "player": "Chase Hampton",
+      "description": "Outrighted to Minors"
+    },
+    {
       "date": "2026-11-24",
       "type": "signed",
       "player": "Brent Suter",
@@ -89,14 +89,20 @@
     {
       "date": "2026-11-20",
       "type": "",
-      "player": "Luis Gil",
+      "player": "Fernando Cruz",
       "description": "Not Offered Contract and Became Free Agent (non-tendered)"
     },
     {
       "date": "2026-11-20",
       "type": "",
-      "player": "Fernando Cruz",
+      "player": "Luis Gil",
       "description": "Not Offered Contract and Became Free Agent (non-tendered)"
+    },
+    {
+      "date": "2026-11-17",
+      "type": "purchased",
+      "player": "Kyle Carr",
+      "description": "Purchased From Minors"
     },
     {
       "date": "2026-11-17",
@@ -118,12 +124,6 @@
     },
     {
       "date": "2026-11-17",
-      "type": "purchased",
-      "player": "Kyle Carr",
-      "description": "Purchased From Minors"
-    },
-    {
-      "date": "2026-11-17",
       "type": "",
       "player": "Chase Hampton",
       "description": "Acquired Off Waivers From Baltimore"
@@ -133,12 +133,6 @@
       "type": "",
       "player": "Yanquiel Fernandez",
       "description": "Declared Free Agency"
-    },
-    {
-      "date": "2026-11-02",
-      "type": "",
-      "player": "Fernando Cruz",
-      "description": "Removed From 60-Day IL (Right elbow discomfort)"
     },
     {
       "date": "2026-11-02",
@@ -161,13 +155,13 @@
     {
       "date": "2026-11-02",
       "type": "",
-      "player": "Kenedy Corona",
+      "player": "Elijah Morgan",
       "description": "Declared Free Agency"
     },
     {
       "date": "2026-11-02",
       "type": "",
-      "player": "Justin Topa",
+      "player": "Kenedy Corona",
       "description": "Declared Free Agency"
     },
     {
@@ -179,26 +173,32 @@
     {
       "date": "2026-11-02",
       "type": "",
-      "player": "Kervin Castro",
-      "description": "Removed From 60-Day IL (Right elbow neuritis)"
-    },
-    {
-      "date": "2026-11-02",
-      "type": "",
       "player": "Alexander Cornielle",
       "description": "Declared Free Agency"
     },
     {
       "date": "2026-11-02",
       "type": "",
-      "player": "Elijah Morgan",
-      "description": "Declared Free Agency"
+      "player": "Fernando Cruz",
+      "description": "Removed From 60-Day IL (Right elbow discomfort)"
+    },
+    {
+      "date": "2026-11-02",
+      "type": "",
+      "player": "Kervin Castro",
+      "description": "Removed From 60-Day IL (Right elbow neuritis)"
     },
     {
       "date": "2026-11-02",
       "type": "",
       "player": "David Bednar",
       "description": "Tendered Qualifying Offer (accepted)"
+    },
+    {
+      "date": "2026-11-02",
+      "type": "",
+      "player": "Justin Topa",
+      "description": "Declared Free Agency"
     }
   ]
 }
