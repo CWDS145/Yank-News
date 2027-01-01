@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T21:08:53Z",
+  "updated": "2027-01-01T01:55:00Z",
   "items": [
     {
       "id": 953298,
@@ -208,58 +208,6 @@
       "from": "New York Yankees",
       "to": "Cleveland Guardians",
       "description": "Cleveland Guardians purchased contract of LHP Geoffrey Gilbert  in the Rule 5 Draft, AAA Phase."
-    },
-    {
-      "id": 951563,
-      "date": "2026-12-01",
-      "type_code": "SFA",
-      "type_desc": "Signed as Free Agent",
-      "player_id": 650333,
-      "player": "Luis Arraez",
-      "from_team_id": null,
-      "to_team_id": 147,
-      "from": null,
-      "to": "New York Yankees",
-      "description": "New York Yankees signed free agent 1B Luis Arraez."
-    },
-    {
-      "id": 951612,
-      "date": "2026-12-01",
-      "type_code": "SFA",
-      "type_desc": "Signed as Free Agent",
-      "player_id": 621112,
-      "player": "Paul Blackburn",
-      "from_team_id": null,
-      "to_team_id": 147,
-      "from": null,
-      "to": "New York Yankees",
-      "description": "New York Yankees signed free agent RHP Paul Blackburn."
-    },
-    {
-      "id": 951781,
-      "date": "2026-12-01",
-      "type_code": "SFA",
-      "type_desc": "Signed as Free Agent",
-      "player_id": 645302,
-      "player": "Victor Robles",
-      "from_team_id": null,
-      "to_team_id": 147,
-      "from": null,
-      "to": "New York Yankees",
-      "description": "New York Yankees signed free agent OF Victor Robles to a minor league contract."
-    },
-    {
-      "id": 951638,
-      "date": "2026-12-01",
-      "type_code": "DES",
-      "type_desc": "Designated for Assignment",
-      "player_id": 690440,
-      "player": "Bradley Hanner",
-      "from_team_id": null,
-      "to_team_id": 147,
-      "from": null,
-      "to": "New York Yankees",
-      "description": "New York Yankees designated RHP Bradley Hanner for assignment."
     }
   ]
 }

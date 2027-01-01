@@ -1,30 +1,21 @@
 {
-  "updated": "2026-12-31T21:08:53Z",
-  "season": 2026,
+  "updated": "2027-01-01T01:55:00Z",
+  "season": 2027,
   "window_days": 10,
-  "window_start": "2026-12-21",
-  "window_end": "2026-12-31",
+  "window_start": "2026-12-22",
+  "window_end": "2027-01-01",
   "hitters": [
     {
       "id": 592450,
       "name": "Aaron Judge",
       "position": "RF",
       "level": "MLB",
-      "level_since": "2026-06-02",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 237,
-        "k": 85,
-        "avg": ".241",
-        "ops": ".871",
-        "avg_num": 0.24050632911392406,
-        "ops_num": 0.8709725514753023
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "MLB"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -32,22 +23,12 @@
       "name": "Ali Sánchez",
       "position": "C",
       "level": "MLB",
-      "level_since": "2026-06-23",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 214,
-        "k": 53,
-        "avg": ".234",
-        "ops": ".653",
-        "avg_num": 0.2336448598130841,
-        "ops_num": 0.6525170815989947
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "MLB",
-        "AAA"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -55,21 +36,12 @@
       "name": "Allan Castro",
       "position": "OF",
       "level": "AAA",
-      "level_since": "2026-11-13",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 448,
-        "k": 92,
-        "avg": ".252",
-        "ops": ".722",
-        "avg_num": 0.25223214285714285,
-        "ops_num": 0.7220739038189533
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "AAA"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -77,21 +49,12 @@
       "name": "Anthony Potestio",
       "position": "2B",
       "level": "Low-A",
-      "level_since": "2026-08-04",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 57,
-        "k": 14,
-        "avg": ".333",
-        "ops": "1.197",
-        "avg_num": 0.3333333333333333,
-        "ops_num": 1.1967105263157896
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "Low-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -99,23 +62,12 @@
       "name": "Anthony Volpe",
       "position": "SS",
       "level": "MLB",
-      "level_since": "2026-09-10",
-      "prior_level": "AAA",
-      "prior_level_since": "2026-08-04",
-      "season": {
-        "ab": 397,
-        "k": 101,
-        "avg": ".252",
-        "ops": ".743",
-        "avg_num": 0.2518891687657431,
-        "ops_num": 0.7434553796329615
-      },
+      "level_since": null,
+      "prior_level": null,
+      "prior_level_since": null,
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "MLB",
-        "AAA",
-        "AA"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -123,21 +75,12 @@
       "name": "Austin Green",
       "position": "SS",
       "level": "Low-A",
-      "level_since": "2026-05-01",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 74,
-        "k": 14,
-        "avg": ".203",
-        "ops": ".610",
-        "avg_num": 0.20270270270270271,
-        "ops_num": 0.6096264804129973
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "Low-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -145,22 +88,12 @@
       "name": "Austin Wells",
       "position": "C",
       "level": "MLB",
-      "level_since": "2026-06-21",
-      "prior_level": "AAA",
-      "prior_level_since": "2026-06-16",
-      "season": {
-        "ab": 346,
-        "k": 107,
-        "avg": ".185",
-        "ops": ".636",
-        "avg_num": 0.18497109826589594,
-        "ops_num": 0.6357012094042351
-      },
+      "level_since": null,
+      "prior_level": null,
+      "prior_level_since": null,
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "MLB",
-        "AAA"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -168,21 +101,12 @@
       "name": "Bear Harrison",
       "position": "C",
       "level": "Low-A",
-      "level_since": "2026-08-04",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 74,
-        "k": 27,
-        "avg": ".149",
-        "ops": ".497",
-        "avg_num": 0.14864864864864866,
-        "ops_num": 0.49711509262071063
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "Low-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -193,18 +117,9 @@
       "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 573,
-        "k": 162,
-        "avg": ".264",
-        "ops": ".897",
-        "avg_num": 0.26352530541012215,
-        "ops_num": 0.8968500043172132
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "MLB"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -212,21 +127,12 @@
       "name": "Blake Cyr",
       "position": "2B",
       "level": "Low-A",
-      "level_since": "2026-08-04",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 36,
-        "k": 13,
-        "avg": ".278",
-        "ops": ".817",
-        "avg_num": 0.2777777777777778,
-        "ops_num": 0.8166666666666667
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "Low-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -234,21 +140,12 @@
       "name": "Blake Schaaf",
       "position": "2B",
       "level": "Low-A",
-      "level_since": "2026-08-27",
-      "prior_level": "MLB",
-      "prior_level_since": "2026-07-29",
-      "season": {
-        "ab": 12,
-        "k": 7,
-        "avg": ".083",
-        "ops": ".483",
-        "avg_num": 0.08333333333333333,
-        "ops_num": 0.48333333333333334
-      },
+      "level_since": null,
+      "prior_level": null,
+      "prior_level_since": null,
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "Low-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -256,21 +153,12 @@
       "name": "Brando Mayea",
       "position": "CF",
       "level": "Low-A",
-      "level_since": "2026-04-03",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 282,
-        "k": 81,
-        "avg": ".262",
-        "ops": ".725",
-        "avg_num": 0.2624113475177305,
-        "ops_num": 0.7247508753029894
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "Low-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -278,22 +166,12 @@
       "name": "Bryce Martin-Grudzielanek",
       "position": "SS",
       "level": "High-A",
-      "level_since": "2026-08-04",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 434,
-        "k": 120,
-        "avg": ".256",
-        "ops": ".745",
-        "avg_num": 0.2557603686635945,
-        "ops_num": 0.7453003413881931
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "High-A",
-        "Low-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -304,18 +182,9 @@
       "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 468,
-        "k": 133,
-        "avg": ".282",
-        "ops": ".850",
-        "avg_num": 0.28205128205128205,
-        "ops_num": 0.8501666745659352
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "AA"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -323,22 +192,12 @@
       "name": "Cody Bellinger",
       "position": "LF",
       "level": "MLB",
-      "level_since": "2026-08-23",
-      "prior_level": "AAA",
-      "prior_level_since": "2026-08-20",
-      "season": {
-        "ab": 502,
-        "k": 90,
-        "avg": ".263",
-        "ops": ".763",
-        "avg_num": 0.26294820717131473,
-        "ops_num": 0.7625624263509343
-      },
+      "level_since": null,
+      "prior_level": null,
+      "prior_level_since": null,
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "MLB",
-        "AAA"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -346,23 +205,12 @@
       "name": "Cole Gabrielson",
       "position": "CF",
       "level": "AA",
-      "level_since": "2026-08-07",
-      "prior_level": "AAA",
-      "prior_level_since": "2026-07-28",
-      "season": {
-        "ab": 229,
-        "k": 50,
-        "avg": ".275",
-        "ops": ".805",
-        "avg_num": 0.27510917030567683,
-        "ops_num": 0.8052433855638326
-      },
+      "level_since": null,
+      "prior_level": null,
+      "prior_level_since": null,
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "AAA",
-        "AA",
-        "High-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -370,23 +218,12 @@
       "name": "Connor McGinnis",
       "position": "SS",
       "level": "AAA",
-      "level_since": "2026-09-17",
-      "prior_level": "AA",
-      "prior_level_since": "2026-05-30",
-      "season": {
-        "ab": 341,
-        "k": 94,
-        "avg": ".255",
-        "ops": ".760",
-        "avg_num": 0.25513196480938416,
-        "ops_num": 0.7595233676083002
-      },
+      "level_since": null,
+      "prior_level": null,
+      "prior_level_since": null,
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "AAA",
-        "AA",
-        "High-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -394,22 +231,12 @@
       "name": "Core Jackson",
       "position": "SS",
       "level": "AA",
-      "level_since": "2026-08-11",
-      "prior_level": "High-A",
-      "prior_level_since": "2026-05-11",
-      "season": {
-        "ab": 386,
-        "k": 86,
-        "avg": ".262",
-        "ops": ".819",
-        "avg_num": 0.2616580310880829,
-        "ops_num": 0.8189887832374879
-      },
+      "level_since": null,
+      "prior_level": null,
+      "prior_level_since": null,
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "AA",
-        "High-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -417,22 +244,12 @@
       "name": "David McCann",
       "position": "C",
       "level": "High-A",
-      "level_since": "2026-08-04",
-      "prior_level": "Low-A",
-      "prior_level_since": "2026-03-17",
-      "season": {
-        "ab": 200,
-        "k": 61,
-        "avg": ".260",
-        "ops": ".852",
-        "avg_num": 0.26,
-        "ops_num": 0.8521052631578947
-      },
+      "level_since": null,
+      "prior_level": null,
+      "prior_level_since": null,
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "High-A",
-        "Low-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -440,21 +257,12 @@
       "name": "Dax Kilby",
       "position": "SS",
       "level": "Low-A",
-      "level_since": "2026-04-03",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 115,
-        "k": 31,
-        "avg": ".261",
-        "ops": ".883",
-        "avg_num": 0.2608695652173913,
-        "ops_num": 0.8828345567476001
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "Low-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -465,18 +273,9 @@
       "level_since": "2026-12-14",
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 304,
-        "k": 80,
-        "avg": ".207",
-        "ops": ".629",
-        "avg_num": 0.20723684210526316,
-        "ops_num": 0.6291309669522644
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "AAA"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -484,21 +283,12 @@
       "name": "Dean Toigo",
       "position": "OF",
       "level": "High-A",
-      "level_since": "2026-08-04",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 80,
-        "k": 24,
-        "avg": ".300",
-        "ops": ".778",
-        "avg_num": 0.3,
-        "ops_num": 0.7777777777777778
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "High-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -506,21 +296,12 @@
       "name": "Diego Castellanos",
       "position": "OF",
       "level": "Low-A",
-      "level_since": "2026-08-04",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 69,
-        "k": 10,
-        "avg": ".275",
-        "ops": ".795",
-        "avg_num": 0.2753623188405797,
-        "ops_num": 0.7952898550724637
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "Low-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -528,21 +309,12 @@
       "name": "Diomedes Hernandez",
       "position": "C",
       "level": "High-A",
-      "level_since": "2026-05-01",
-      "prior_level": "AA",
-      "prior_level_since": "2026-04-12",
-      "season": {
-        "ab": 19,
-        "k": 5,
-        "avg": ".211",
-        "ops": ".634",
-        "avg_num": 0.21052631578947367,
-        "ops_num": 0.6339712918660287
-      },
+      "level_since": null,
+      "prior_level": null,
+      "prior_level_since": null,
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "High-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -550,22 +322,12 @@
       "name": "Duncan Pastore",
       "position": "3B",
       "level": "AA",
-      "level_since": "2026-05-04",
-      "prior_level": "AAA",
-      "prior_level_since": "2026-04-28",
-      "season": {
-        "ab": 35,
-        "k": 9,
-        "avg": ".286",
-        "ops": ".746",
-        "avg_num": 0.2857142857142857,
-        "ops_num": 0.7464285714285714
-      },
+      "level_since": null,
+      "prior_level": null,
+      "prior_level_since": null,
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "AAA",
-        "AA"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -576,18 +338,9 @@
       "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 198,
-        "k": 71,
-        "avg": ".197",
-        "ops": ".592",
-        "avg_num": 0.19696969696969696,
-        "ops_num": 0.5918411583647636
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "Low-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -595,21 +348,12 @@
       "name": "Edinson Duran",
       "position": "C",
       "level": "AAA",
-      "level_since": "2026-04-02",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 5,
-        "k": 1,
-        "avg": ".200",
-        "ops": ".733",
-        "avg_num": 0.2,
-        "ops_num": 0.7333333333333334
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "AAA"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -617,22 +361,12 @@
       "name": "Enmanuel Tejeda",
       "position": "3B",
       "level": "High-A",
-      "level_since": "2026-05-12",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 407,
-        "k": 94,
-        "avg": ".224",
-        "ops": ".688",
-        "avg_num": 0.22358722358722358,
-        "ops_num": 0.6878348169331776
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "High-A",
-        "Low-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -640,21 +374,12 @@
       "name": "Eric Genther",
       "position": "C",
       "level": "High-A",
-      "level_since": "2026-03-30",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 391,
-        "k": 91,
-        "avg": ".274",
-        "ops": ".847",
-        "avg_num": 0.27365728900255754,
-        "ops_num": 0.8468506634448925
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "High-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -662,22 +387,12 @@
       "name": "Gabriel Lara",
       "position": "CF",
       "level": "High-A",
-      "level_since": "2026-07-28",
-      "prior_level": "Low-A",
-      "prior_level_since": "2026-05-12",
-      "season": {
-        "ab": 85,
-        "k": 27,
-        "avg": ".165",
-        "ops": ".632",
-        "avg_num": 0.16470588235294117,
-        "ops_num": 0.6319327731092437
-      },
+      "level_since": null,
+      "prior_level": null,
+      "prior_level_since": null,
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "High-A",
-        "Low-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -685,22 +400,12 @@
       "name": "Garrett Martin",
       "position": "RF",
       "level": "MLB",
-      "level_since": "2026-06-20",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 293,
-        "k": 78,
-        "avg": ".270",
-        "ops": ".907",
-        "avg_num": 0.2696245733788396,
-        "ops_num": 0.9073891831906029
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "AAA",
-        "AA"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -708,23 +413,12 @@
       "name": "George Lombard Jr.",
       "position": "SS",
       "level": "MLB",
-      "level_since": "2026-04-29",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 438,
-        "k": 120,
-        "avg": ".265",
-        "ops": ".820",
-        "avg_num": 0.2648401826484018,
-        "ops_num": 0.8199084991565317
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "MLB",
-        "AAA",
-        "AA"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -732,21 +426,12 @@
       "name": "Giancarlo Stanton",
       "position": "DH",
       "level": "MLB",
-      "level_since": "2026-04-28",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 90,
-        "k": 29,
-        "avg": ".256",
-        "ops": ".724",
-        "avg_num": 0.25555555555555554,
-        "ops_num": 0.7243055555555555
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "MLB"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -754,22 +439,12 @@
       "name": "Greg Jones",
       "position": "LF",
       "level": "AAA",
-      "level_since": "2026-11-24",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 245,
-        "k": 96,
-        "avg": ".229",
-        "ops": ".648",
-        "avg_num": 0.22857142857142856,
-        "ops_num": 0.6475858636137382
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "MLB",
-        "AAA"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -777,21 +452,12 @@
       "name": "Gregory Bozzo",
       "position": "C",
       "level": "Low-A",
-      "level_since": "2026-04-03",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 19,
-        "k": 7,
-        "avg": ".263",
-        "ops": ".807",
-        "avg_num": 0.2631578947368421,
-        "ops_num": 0.8070175438596491
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "Low-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -799,22 +465,12 @@
       "name": "Heliot Ramos",
       "position": "LF",
       "level": "MLB",
-      "level_since": "2026-08-03",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 430,
-        "k": 130,
-        "avg": ".251",
-        "ops": ".736",
-        "avg_num": 0.25116279069767444,
-        "ops_num": 0.7359408033826639
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "MLB",
-        "AAA"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -822,22 +478,12 @@
       "name": "J.C. Escarra",
       "position": "C",
       "level": "MLB",
-      "level_since": "2026-09-28",
-      "prior_level": "AAA",
-      "prior_level_since": "2026-06-26",
-      "season": {
-        "ab": 341,
-        "k": 61,
-        "avg": ".273",
-        "ops": ".776",
-        "avg_num": 0.2727272727272727,
-        "ops_num": 0.7760541488327221
-      },
+      "level_since": null,
+      "prior_level": null,
+      "prior_level_since": null,
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "MLB",
-        "AAA"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -845,21 +491,12 @@
       "name": "Jace Avina",
       "position": "LF",
       "level": "AA",
-      "level_since": "2026-06-03",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 460,
-        "k": 126,
-        "avg": ".254",
-        "ops": ".817",
-        "avg_num": 0.2543478260869565,
-        "ops_num": 0.8170153644982021
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "AA"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -867,21 +504,12 @@
       "name": "Jackson Castillo",
       "position": "RF",
       "level": "AA",
-      "level_since": "2026-04-02",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 395,
-        "k": 90,
-        "avg": ".241",
-        "ops": ".701",
-        "avg_num": 0.24050632911392406,
-        "ops_num": 0.7011178694722999
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "AA"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -889,22 +517,12 @@
       "name": "Jackson Lovich",
       "position": "SS",
       "level": "High-A",
-      "level_since": "2026-07-28",
-      "prior_level": "Low-A",
-      "prior_level_since": "2026-04-03",
-      "season": {
-        "ab": 449,
-        "k": 146,
-        "avg": ".287",
-        "ops": ".873",
-        "avg_num": 0.2873051224944321,
-        "ops_num": 0.8730337569326172
-      },
+      "level_since": null,
+      "prior_level": null,
+      "prior_level_since": null,
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "High-A",
-        "Low-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -912,22 +530,12 @@
       "name": "Jasson Domínguez",
       "position": "RF",
       "level": "MLB",
-      "level_since": "2026-09-28",
-      "prior_level": "AAA",
-      "prior_level_since": "2026-09-11",
-      "season": {
-        "ab": 440,
-        "k": 98,
-        "avg": ".259",
-        "ops": ".736",
-        "avg_num": 0.2590909090909091,
-        "ops_num": 0.7364153961980049
-      },
+      "level_since": null,
+      "prior_level": null,
+      "prior_level_since": null,
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "MLB",
-        "AAA"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -935,21 +543,12 @@
       "name": "JoJo Jackson",
       "position": "OF",
       "level": "Low-A",
-      "level_since": "2026-07-02",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 188,
-        "k": 50,
-        "avg": ".277",
-        "ops": ".798",
-        "avg_num": 0.2765957446808511,
-        "ops_num": 0.7980589772303098
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "Low-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -957,22 +556,12 @@
       "name": "Josh Moylan",
       "position": "1B",
       "level": "AA",
-      "level_since": "2026-06-23",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 424,
-        "k": 168,
-        "avg": ".243",
-        "ops": ".811",
-        "avg_num": 0.2429245283018868,
-        "ops_num": 0.8110999598554798
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "AA",
-        "High-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -980,21 +569,12 @@
       "name": "Josue Gonzalez",
       "position": "C",
       "level": "High-A",
-      "level_since": "2026-03-30",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 215,
-        "k": 64,
-        "avg": ".219",
-        "ops": ".730",
-        "avg_num": 0.2186046511627907,
-        "ops_num": 0.7298801973220579
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "High-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -1002,22 +582,12 @@
       "name": "Kevin Verde",
       "position": "SS",
       "level": "AA",
-      "level_since": "2026-05-23",
-      "prior_level": "Low-A",
-      "prior_level_since": "2026-04-03",
-      "season": {
-        "ab": 136,
-        "k": 41,
-        "avg": ".199",
-        "ops": ".592",
-        "avg_num": 0.19852941176470587,
-        "ops_num": 0.592163577759871
-      },
+      "level_since": null,
+      "prior_level": null,
+      "prior_level_since": null,
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "AA",
-        "Low-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -1025,21 +595,12 @@
       "name": "Kyle West",
       "position": "3B",
       "level": "High-A",
-      "level_since": "2026-03-30",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 482,
-        "k": 160,
-        "avg": ".226",
-        "ops": ".695",
-        "avg_num": 0.22614107883817428,
-        "ops_num": 0.6945640056976528
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "High-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -1047,21 +608,12 @@
       "name": "Luis Arraez",
       "position": "1B",
       "level": "MLB",
-      "level_since": "2026-12-01",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 596,
-        "k": 28,
-        "avg": ".310",
-        "ops": ".765",
-        "avg_num": 0.3104026845637584,
-        "ops_num": 0.7646094662930063
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "MLB"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -1070,22 +622,11 @@
       "position": "LF",
       "level": "AA",
       "level_since": "2026-12-10",
-      "prior_level": "High-A",
-      "prior_level_since": "2026-06-04",
-      "season": {
-        "ab": 259,
-        "k": 35,
-        "avg": ".320",
-        "ops": ".763",
-        "avg_num": 0.3204633204633205,
-        "ops_num": 0.7628609494806677
-      },
+      "prior_level": null,
+      "prior_level_since": null,
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "AA",
-        "High-A",
-        "Low-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -1093,21 +634,12 @@
       "name": "Luis Escudero",
       "position": "2B",
       "level": "Low-A",
-      "level_since": "2026-05-23",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 153,
-        "k": 34,
-        "avg": ".288",
-        "ops": "1.011",
-        "avg_num": 0.2875816993464052,
-        "ops_num": 1.011001100110011
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "Low-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -1115,21 +647,12 @@
       "name": "Luis García Jr.",
       "position": "1B",
       "level": "MLB",
-      "level_since": "2026-08-03",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 516,
-        "k": 97,
-        "avg": ".277",
-        "ops": ".831",
-        "avg_num": 0.2771317829457364,
-        "ops_num": 0.8307100946507345
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "MLB"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -1137,21 +660,12 @@
       "name": "Luis Puello",
       "position": "C",
       "level": "Low-A",
-      "level_since": "2026-05-12",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 283,
-        "k": 89,
-        "avg": ".254",
-        "ops": ".808",
-        "avg_num": 0.254416961130742,
-        "ops_num": 0.807549498008862
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "Low-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -1159,21 +673,12 @@
       "name": "Maika Niu",
       "position": "CF",
       "level": "High-A",
-      "level_since": "2026-08-04",
-      "prior_level": "MLB",
-      "prior_level_since": "2026-07-14",
-      "season": {
-        "ab": 85,
-        "k": 28,
-        "avg": ".212",
-        "ops": ".710",
-        "avg_num": 0.21176470588235294,
-        "ops_num": 0.71
-      },
+      "level_since": null,
+      "prior_level": null,
+      "prior_level_since": null,
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "High-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -1184,18 +689,9 @@
       "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 288,
-        "k": 48,
-        "avg": ".264",
-        "ops": ".687",
-        "avg_num": 0.2638888888888889,
-        "ops_num": 0.6866675429372591
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "AA"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -1203,22 +699,12 @@
       "name": "Marco Luciano",
       "position": "SS",
       "level": "MLB",
-      "level_since": "2026-01-22",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 420,
-        "k": 122,
-        "avg": ".293",
-        "ops": ".933",
-        "avg_num": 0.29285714285714287,
-        "ops_num": 0.9326620303293731
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "AAA",
-        "AA"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -1226,22 +712,12 @@
       "name": "Max Schuemann",
       "position": "LF",
       "level": "MLB",
-      "level_since": "2026-09-28",
-      "prior_level": "AAA",
-      "prior_level_since": "2026-09-22",
-      "season": {
-        "ab": 262,
-        "k": 60,
-        "avg": ".244",
-        "ops": ".780",
-        "avg_num": 0.24427480916030533,
-        "ops_num": 0.7796511771535858
-      },
+      "level_since": null,
+      "prior_level": null,
+      "prior_level_since": null,
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "MLB",
-        "AAA"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -1249,22 +725,12 @@
       "name": "Omar Alfonzo",
       "position": "C",
       "level": "AA",
-      "level_since": "2026-08-01",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 308,
-        "k": 119,
-        "avg": ".201",
-        "ops": ".636",
-        "avg_num": 0.2012987012987013,
-        "ops_num": 0.6355266546484677
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "AA",
-        "Low-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -1272,21 +738,12 @@
       "name": "Paul Gutierrez-Contreras II",
       "position": "OF",
       "level": "Low-A",
-      "level_since": "2026-08-04",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 60,
-        "k": 10,
-        "avg": ".283",
-        "ops": ".825",
-        "avg_num": 0.2833333333333333,
-        "ops_num": 0.8252252252252252
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "Low-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -1297,18 +754,9 @@
       "level_since": "2026-12-10",
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 195,
-        "k": 33,
-        "avg": ".236",
-        "ops": ".612",
-        "avg_num": 0.2358974358974359,
-        "ops_num": 0.6118859333812605
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "AAA"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -1316,7 +764,7 @@
       "name": "Richie Bonomolo Jr.",
       "position": "RF",
       "level": "Low-A",
-      "level_since": "2026-03-17",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
       "season": null,
@@ -1329,21 +777,12 @@
       "name": "Robbie Burnett",
       "position": "OF",
       "level": "High-A",
-      "level_since": "2026-04-07",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 123,
-        "k": 47,
-        "avg": ".211",
-        "ops": ".701",
-        "avg_num": 0.21138211382113822,
-        "ops_num": 0.7010752688172043
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "High-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -1351,22 +790,12 @@
       "name": "Roderick Arias",
       "position": "SS",
       "level": "AA",
-      "level_since": "2026-08-04",
-      "prior_level": "High-A",
-      "prior_level_since": "2026-03-30",
-      "season": {
-        "ab": 476,
-        "k": 164,
-        "avg": ".267",
-        "ops": ".784",
-        "avg_num": 0.2668067226890756,
-        "ops_num": 0.7840512804756272
-      },
+      "level_since": null,
+      "prior_level": null,
+      "prior_level_since": null,
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "AA",
-        "High-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -1377,18 +806,9 @@
       "level_since": "2026-12-10",
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 288,
-        "k": 69,
-        "avg": ".267",
-        "ops": ".819",
-        "avg_num": 0.2673611111111111,
-        "ops_num": 0.8192114838480653
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "AA"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -1396,22 +816,12 @@
       "name": "Ryan McMahon",
       "position": "3B",
       "level": "MLB",
-      "level_since": "2026-09-01",
-      "prior_level": "AA",
-      "prior_level_since": "2026-08-29",
-      "season": {
-        "ab": 331,
-        "k": 108,
-        "avg": ".211",
-        "ops": ".630",
-        "avg_num": 0.21148036253776434,
-        "ops_num": 0.6297174141643438
-      },
+      "level_since": null,
+      "prior_level": null,
+      "prior_level_since": null,
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "MLB",
-        "AA"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -1419,22 +829,12 @@
       "name": "Spencer Jones",
       "position": "CF",
       "level": "MLB",
-      "level_since": "2026-07-26",
-      "prior_level": "AAA",
-      "prior_level_since": "2026-07-23",
-      "season": {
-        "ab": 455,
-        "k": 177,
-        "avg": ".257",
-        "ops": ".828",
-        "avg_num": 0.2571428571428571,
-        "ops_num": 0.8284105104914353
-      },
+      "level_since": null,
+      "prior_level": null,
+      "prior_level_since": null,
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "MLB",
-        "AAA"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -1442,21 +842,12 @@
       "name": "Tyce Armstrong",
       "position": "2B",
       "level": "Low-A",
-      "level_since": "2026-08-04",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 71,
-        "k": 20,
-        "avg": ".310",
-        "ops": "1.041",
-        "avg_num": 0.30985915492957744,
-        "ops_num": 1.040779561087455
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "Low-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -1464,22 +855,12 @@
       "name": "Tyler Hardman",
       "position": "1B",
       "level": "AAA",
-      "level_since": "2026-05-23",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 474,
-        "k": 130,
-        "avg": ".243",
-        "ops": ".785",
-        "avg_num": 0.24261603375527427,
-        "ops_num": 0.7847270050110433
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "AAA",
-        "AA"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -1487,21 +868,12 @@
       "name": "Tyler Wilson",
       "position": "LF",
       "level": "High-A",
-      "level_since": "2026-04-02",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 45,
-        "k": 7,
-        "avg": ".200",
-        "ops": ".533",
-        "avg_num": 0.2,
-        "ops_num": 0.5329059829059829
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "High-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -1509,22 +881,12 @@
       "name": "Victor Robles",
       "position": "OF",
       "level": "AAA",
-      "level_since": "2026-12-01",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 176,
-        "k": 35,
-        "avg": ".256",
-        "ops": ".653",
-        "avg_num": 0.2556818181818182,
-        "ops_num": 0.6531818181818182
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "MLB",
-        "AAA"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -1532,21 +894,12 @@
       "name": "Wilberson De Pena",
       "position": "OF",
       "level": "Low-A",
-      "level_since": "2026-07-28",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 82,
-        "k": 27,
-        "avg": ".183",
-        "ops": ".638",
-        "avg_num": 0.18292682926829268,
-        "ops_num": 0.637592788971368
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "Low-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -1554,22 +907,12 @@
       "name": "Willy Montero",
       "position": "CF",
       "level": "High-A",
-      "level_since": "2026-07-28",
-      "prior_level": "Low-A",
-      "prior_level_since": "2026-06-27",
-      "season": {
-        "ab": 356,
-        "k": 103,
-        "avg": ".270",
-        "ops": ".779",
-        "avg_num": 0.2696629213483146,
-        "ops_num": 0.7785427221011519
-      },
+      "level_since": null,
+      "prior_level": null,
+      "prior_level_since": null,
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "High-A",
-        "Low-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -1577,21 +920,12 @@
       "name": "Wilson Rodriguez",
       "position": "CF",
       "level": "High-A",
-      "level_since": "2026-03-30",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 293,
-        "k": 72,
-        "avg": ".259",
-        "ops": ".805",
-        "avg_num": 0.2593856655290102,
-        "ops_num": 0.8054512439750159
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "High-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     },
     {
@@ -1599,21 +933,12 @@
       "name": "Yostin Pena",
       "position": "OF",
       "level": "Low-A",
-      "level_since": "2026-07-28",
+      "level_since": null,
       "prior_level": null,
       "prior_level_since": null,
-      "season": {
-        "ab": 96,
-        "k": 16,
-        "avg": ".323",
-        "ops": ".941",
-        "avg_num": 0.3229166666666667,
-        "ops_num": 0.9409722222222223
-      },
+      "season": null,
       "last_10": null,
-      "season_levels": [
-        "Low-A"
-      ],
+      "season_levels": [],
       "last_10_levels": []
     }
   ]
